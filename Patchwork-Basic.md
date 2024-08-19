@@ -7,11 +7,13 @@ Ruby Gems can be installed and enabled using radio buttons to bring extra featur
 You can build on top of the base layer with Patchwork Community features. This allows you to create dedicated spaces in your server with their own rules.
 
 ## Enhanced server settings
-_Spam & moderation filters_
+### Spam & moderation filters
 
 Create custom lists of filtered keywords to control what content from the wider network federates and appears on your server.
 
-_Federation choices_
+You can also add an option for new users to answer a simple question, such as “What colour is grass?” so spam bots can’t easily sign up.
+
+### Federation choices
 
 Decide which parts of the social web you want to be connected to - opt in or out of connections to Bluesky, Threads, the Fediverse & nostr.
 
@@ -20,26 +22,43 @@ Federation choices are listed publicly on your server home page, helping new use
 These controls won’t affect your IFTAS blocklists or connections within the Fediverse at first, but we’re hoping to integrate IFTAS services down the road.
 
 ## Enhanced end user experience
-_Guest sign in_
-
+### Guest sign in
 Allow anyone with a Mastodon account to participate on your server with guest sign-in. You can control their access and permissions in each Community, creating levels of engagement and participation.
 
-_Quote posts_
-
+### Quote posts
 Enable or prevent users from being able to add their thoughts as they share someone else’s post.
 
-_Local posts_
-
+### Local posts
 Allow users to publish posts just to your server, fostering a greater sense of community.
 
-_Long posts_
-
+### Long posts
 Set a custom character limit for posts on the server.
 
-_Markdown_
-
+### Markdown
 Make all text within the server, including user’s posts and bios, are visible to search. Users are able to opt-out if they choose.
 
-_Full text search_
-
+### Full text search
 Make all text within the server searchable including posts and bios.
+
+## Patchwork Community
+Make and display local, server-run Communities, creating dedicated spaces with their own rules for certain conversations and topics. These can be populated with content from the wider Fediverse and social web, using hashtags and relays.
+
+You can control access & permissions of custom Communities, for example by not allowing Guests to post or making all posts from end-users local only.
+
+### Curated content
+You can select relevant hashtags from the wider federated network to populate your community, as well as specific  accounts (key contributors) to include all of the content they post.
+
+You can fine tune your selections by choosing whether federated content includes reposts, replies or only original posts.
+
+Screen out the noise by using keyword filters to block specific content from taking over your Community, and choose specific accounts to mute.
+
+### Two timelines
+Each Community supports users in navigating and organising content with two timelines: All & For You.
+
+The All timeline includes all the federated content and local posts specific to that Communtiy.
+
+The For You timeline is a collaboration between you and the user. It only displays posts from Key Contributors and any users or hashtags in the Community the user has opted to follow.
+
+### Channels
+You can also choose to broadcast your Community as a Channel - allowing users on other Patchwork enhanced servers to discover and participate from their own server. See the sections on the Discovery Hub and Channels for more detail.
+
