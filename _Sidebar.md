@@ -11,4 +11,4 @@
 9. [The Newsmast Foundation](https://github.com/patchwork-hub/patchwork_dashboard/wiki/The-Newsmast-Foundation)
 10. [Contributions](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Contributions)
 11. [Licensing](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Licensing)
-12. Roadmap
+12. [Roadmap](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Roadmap)
