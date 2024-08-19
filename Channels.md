@@ -16,7 +16,7 @@ The creation process of a Channel from scratch is very similar to the Community 
 
 Channels are broadcast through:
 * Discovery Hub - Users and admins on other Patchwork servers can browse, follow and integrate your Channels to their servers through the Discovery Hub. See the [Discovery Hub](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hubs#discovery-hub) section for more detail.
-* Feeds - Available to all social web accounts as a followable Feed. See Feeds for more detail.
+* Feeds - Available to all social web accounts as a followable Feed. See [Feeds](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels#feeds) for more detail.
 * Third party apps - Your Channel can be discovered by users on third party apps if the app enables Hooks.
 
 ## Feeds
