@@ -12,7 +12,7 @@ Different ways Channels can be deployed:
 ## Creating & broadcasting Channels
 Channels can either be built from scratch or converted from the “All” timeline of a Community, hosted on a Patchwork enhanced server. 
 
-The creation process of a Channel from scratch is very similar to the Community creation process. See the Patchwork Community section for more detail.
+The creation process of a Channel from scratch is very similar to the Community creation process. See the [Patchwork Community](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Patchwork-Basic#patchwork-community) section for more detail.
 
 Channels are broadcast through:
 * Discovery Hub - Users and admins on other Patchwork servers can browse, follow and integrate your Channels to their servers through the Discovery Hub. See the [Discovery Hub](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hubs#discovery-hub) section for more detail.
