@@ -10,5 +10,5 @@
 8. [Is Patchwork for me?](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Is-Patchwork-for-me%3F)
 9. [The Newsmast Foundation](https://github.com/patchwork-hub/patchwork_dashboard/wiki/The-Newsmast-Foundation)
 10. [Contributions](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Contributions)
-11. Licensing
+11. [Licensing](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Licensing)
 12. Roadmap
