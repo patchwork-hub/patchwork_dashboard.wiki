@@ -11,7 +11,7 @@ Patchwork brings new layers and services to ActivityPub networks, opening up new
 
 Patchwork supports and enhances the running of existing base level server software, such as Mastodon, as well as user facing platforms and apps built on top of them. It delivers new features and tools in the form of easy to use plug-ins, cloud based servers and micro-servers. 
 
-Enhancements made to a server by Patchwork are open to be read and processed by any Fediverse app with a few small tweaks. Please see the section on Hooks for more detail.
+Enhancements made to a server by Patchwork are open to be read and processed by any Fediverse app with a few small tweaks. Please see the section on [Hooks](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hooks) for more detail.
 
 Support is always available. Patchwork goes hand in hand with channel.org, a social web accelerator programme run by the Newsmast Foundation, helping organisations to discover, understand and get the most out of the social web.
 
