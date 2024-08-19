@@ -56,7 +56,7 @@ You can browse all Feeds, Channels & public Communities, which can be added to t
 
 End-users can also browse Feeds, Channels & public Communities and go to the source to view and, if allowed, participate on timelines.
 
-## Newsletter Hub:
+## Newsletter Hub
 Foster a closer, more transparent connection with users on your server by sending regular, custom newsletters.
 
 Comes with a built-in newsletter builder, letting you design, write and send from one place - you can even schedule newsletters well in advance to optimise readership.
