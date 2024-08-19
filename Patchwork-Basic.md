@@ -60,5 +60,5 @@ The All timeline includes all the federated content and local posts specific to 
 The For You timeline is a collaboration between you and the user. It only displays posts from Key Contributors and any users or hashtags in the Community the user has opted to follow.
 
 ### Channels
-You can also choose to broadcast your Community as a Channel - allowing users on other Patchwork enhanced servers to discover and participate from their own server. See the sections on the Discovery Hub and Channels for more detail.
+You can also choose to broadcast your Community as a Channel - allowing users on other Patchwork enhanced servers to discover and participate from their own server. See the sections on the [Discovery Hub](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hubs#discovery-hub) and [Channels](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels) for more detail.
 
