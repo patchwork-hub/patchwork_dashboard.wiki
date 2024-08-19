@@ -1,5 +1,5 @@
 # Contents
-1. Home
+1. [Home](https://github.com/patchwork-hub/patchwork_dashboard/wiki)
 1. Overview
 2. Patchwork Basic
 4. [Hubs](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hubs)
