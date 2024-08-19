@@ -5,7 +5,7 @@
 4. [Hubs](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hubs)
 4. [Channels](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels)
 5. [Apps](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Apps) 
-6. Hooks
+6. [Hooks](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hooks)
 7. channel.org
 8. Is Patchwork for me?
 9. The Newsmast Foundation
