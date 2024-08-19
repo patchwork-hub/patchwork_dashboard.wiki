@@ -1,4 +1,3 @@
-# Patchwork
 _Created & maintained by the Newsmast Foundation._
 
 
@@ -33,7 +32,7 @@ For now, Patchwork will only work in conjunction with a Mastodon server but our 
 11. Licensing
 12. Roadmap
 
-### See a Patchwork server in action 
+# See a Patchwork server in action 
 The full version of Patchwork supports in our flagship service, Newsmast.
 
 To see all Patchwork has to offer, get Newsmast as a mobile app on iOS & Android. Or go to newsmast.org for the web experience. You can also get Newsmast for desktop by installing it through the web app.
