@@ -1,6 +1,6 @@
 We have ambitious plans for Patchwork. We will update our roadmap with more information when we are able.
 
-**Hubs Roadmap **
+**Hubs Roadmap**
 * Moderation Hub
 > * Content and Account Labels modeled on Bluesky.
 > * Trusted Third Party Moderation.
