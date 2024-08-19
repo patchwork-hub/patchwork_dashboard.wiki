@@ -1,4 +1,5 @@
 # Contents
+1. Home
 1. Overview
 2. Patchwork Basic
 3. Hubs
