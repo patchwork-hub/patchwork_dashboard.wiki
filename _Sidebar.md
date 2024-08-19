@@ -2,7 +2,7 @@
 1. Home
 1. Overview
 2. Patchwork Basic
-3. Hubs
+4. [Hubs](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hubs)
 4. Channels
 5. Apps 
 6. Hooks
