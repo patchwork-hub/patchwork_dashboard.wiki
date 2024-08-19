@@ -1,0 +1,1 @@
+Patchwork is an open source project, licensed under AGPL-3.0. Have fun!
