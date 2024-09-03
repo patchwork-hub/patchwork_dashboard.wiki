@@ -65,7 +65,8 @@ Please follow the simple steps below to install Patchwork Dashboard:
 
 8. To login to the dashboard, use your Mastodon instance's admin account.
 
-Your Patchwork Dashboard can then be configured through the frontend application. 
+
+Once set up, your Patchwork Dashboard can then be configured through the frontend application. 
 
 # Install gems
 
