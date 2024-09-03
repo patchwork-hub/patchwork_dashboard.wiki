@@ -25,13 +25,13 @@ git@github.com:patchwork-hub/patchwork_dashboard.git`
 3. Modify following environment variables:
 `RAILS_ENV=production
 
-# Redis
-# Connect with your mastodon instance's redis
+Redis
+Connect with your mastodon instance's redis
 REDIS_HOST=localhost
 REDIS_PORT=6379
 
-# PostgreSQL 
-# Connect with your mastodon instance's database
+PostgreSQL 
+Connect with your mastodon instance's database
 DB_HOST=your_db_host
 DB_NAME=your_mastodon_instance_db
 DB_USER=your_db_username
