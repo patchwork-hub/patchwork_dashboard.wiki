@@ -17,9 +17,9 @@ Please follow the simple steps below to install Patchwork Dashboard:
 
 1. Clone this repository (Patchwork Dashboard) in your server:
 
-`git clone 
+`git clone`
 
-git@github.com:patchwork-hub/patchwork_dashboard.git`
+`git@github.com:patchwork-hub/patchwork_dashboard.git`
 
 2. Create .env file by copying the .env.sample file:
 
@@ -31,27 +31,27 @@ git@github.com:patchwork-hub/patchwork_dashboard.git`
 
 4. Connect with your mastodon server's redis
 
-`REDIS_HOST=localhost
+`REDIS_HOST=localhost`
 
-REDIS_PORT=6379`
+`REDIS_PORT=6379`
 
 5. PostgreSQL - Connect with your mastodon instance's database
 
-`DB_HOST=your_db_host
+`DB_HOST=your_db_host`
 
-DB_NAME=your_mastodon_instance_db
+`DB_NAME=your_mastodon_instance_db`
 
-DB_USER=your_db_username
+`DB_USER=your_db_username`
 
-DB_PASS=your_db_password
+`DB_PASS=your_db_password`
 
-DB_PORT=5432`
+`DB_PORT=5432`
 
 4. Run the docker commands below to build the docker image and run the containers:
 
-`$ docker-compose build
+`$ docker-compose build`
 
-$ docker-compose up -d`
+`$ docker-compose up -d`
 
 5. Get inside the docker container to feed necessary data to database:
 
