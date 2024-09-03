@@ -16,36 +16,42 @@ Please follow the simple steps below to install Patchwork Dashboard:
 
 
 1. Clone this repository (Patchwork Dashboard) in your server:
+
 `git clone 
 git@github.com:patchwork-hub/patchwork_dashboard.git`
 
 2. Create .env file by coping .env.sample file:
+
 `$ cp .env.sample .env`
 
 3. Modify following environment variables:
-`RAILS_ENV=production
 
-Redis
-Connect with your mastodon instance's redis
-REDIS_HOST=localhost
-REDIS_PORT=6379
+`RAILS_ENV=production`
 
-PostgreSQL 
-Connect with your mastodon instance's database
-DB_HOST=your_db_host
-DB_NAME=your_mastodon_instance_db
-DB_USER=your_db_username
-DB_PASS=your_db_password
-DB_PORT=5432`
+4. Connect with your mastodon instance's redis
+
+`REDIS_HOST=localhost`
+`REDIS_PORT=6379`
+
+5. PostgreSQL - Connect with your mastodon instance's database
+
+`DB_HOST=your_db_host`
+`DB_NAME=your_mastodon_instance_db`
+`DB_USER=your_db_username`
+`DB_PASS=your_db_password`
+`DB_PORT=5432`
 
 4. Run the docker commands below to build the docker image and run the containers:
-`$ docker-compose build
-$ docker-compose up -d`
+
+`$ docker-compose build`
+`$ docker-compose up -d`
 
 5. Get inside the docker container to feed necessary data to database:
+
 `$ docker exec -it patchwork-dashboard bash`
 
 6. Once your are inside the docker container, run below command to feed the data:
+
 `$ RAILS_ENV=production bundle exec rake db:seed`
 
 7. The container is open to port 3001 and you can access the application with ServerIP:3001.
