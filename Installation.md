@@ -2,7 +2,7 @@ Patchwork is a framework to add a suite of plug-ins to a Mastodon server, creati
 
 Before running Patchwork, please ensure you have set up a Mastodon server and it is running properly.
 
-[You can find the instructions to do so here.](https://docs.joinmastodon.org/admin/install/)
+[You can find the instructions to set up a Mastodon server here.](https://docs.joinmastodon.org/admin/install/)
 
 Patchwork begins with the Dashboard. 
 
