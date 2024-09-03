@@ -5,12 +5,12 @@ The Dashboard is the framework which supports all aspects of Patchwork. By itsel
 
 Ruby Gems can be installed and enabled using radio buttons to bring extra features including custom spam & moderation filters, Federation controls, guest sign-in with any Mastodon account and advanced features for your users.
 
-You can build on top of the base layer with Patchwork's community features. This allows you to create dedicated spaces in your server with their own rules.
+You can build on top of the Dashboard with Patchwork's community features. This allows you to create dedicated spaces, known as Channels, in your server with their own rules.
 
 ## Patchwork Hubs
 Some Gems give you access to Hubs which provide off-server services that are shared with the wider network of Patchwork enhanced servers and evolve collectively with the participation of other admins. 
 
-Features include more moderation tools, timeline fine tuning, Channel creation, discover other Patchwork servers, custom themes, newsletters and third party plug-ins.
+Features include more moderation tools, timeline fine tuning, discover other Patchwork servers, custom themes, newsletters and third party plug-ins.
 
 ## Patchwork Channels
 Connect your Channels hosted on your server with the wider social web and bring more people into the conversation. Patchwork introduces mechanisms to connect local Channels with users on other servers, 3rd party apps and beyond. You can also import Channels to your server from the wider network as extra timelines.
