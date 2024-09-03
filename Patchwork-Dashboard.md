@@ -48,19 +48,19 @@ Make and display local, server-run Channels, creating dedicated spaces with thei
 You can control access & permissions of custom Channels, for example by not allowing Guests to post or making all posts from end-users local only.
 
 ### Curated content
-You can select relevant hashtags from the wider federated network to populate your channels, as well as specific accounts (key contributors) to include all of the content they post.
+You can select relevant hashtags from the wider federated network to populate your Channels, as well as specific accounts (key contributors) to include all of the content they post.
 
 You can fine tune your selections by choosing whether federated content includes reposts, replies or only original posts.
 
-Screen out the noise by using keyword filters to block specific content from taking over your channel, and choose specific accounts to mute.
+Screen out the noise by using keyword filters to block specific content from taking over your Channel, and choose specific accounts to mute.
 
 ### Two timelines
 Each Channel supports users in navigating and organising content with two timelines: All & For You.
 
-The All timeline includes all the federated content and local posts specific to that channel.
+The All timeline includes all the federated content and local posts specific to that Channel.
 
-The For You timeline is a collaboration between you and the user. It only displays posts from Key Contributors and any users or hashtags in the channel the user has opted to follow.
+The For You timeline is a collaboration between you and the user. It only displays posts from Key Contributors and any users or hashtags in the Channel the user has opted to follow.
 
 ### Broadcast
-You can also choose to broadcast your channel to the social web - allowing users on other Patchwork enhanced servers to discover and participate from their own server. See the sections on the [Discovery Hub](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hubs#discovery-hub) and [Channels](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels) for more detail.
+You can also choose to broadcast your Channel to the social web - allowing users on other Patchwork enhanced servers to discover and participate from their own server. See the sections on the [Discovery Hub](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hubs#discovery-hub) and [Channels](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels) for more detail.
 
