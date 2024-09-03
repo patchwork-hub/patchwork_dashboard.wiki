@@ -1,4 +1,6 @@
-This is a very brief overview of Patchwork's architecture. Patchwork is a little like a classic lego kit - a lot of pieces that can be arranged in various ways to produce unique outcomes. But there are themes throughout all the technology - community, connectivity & safety.
+This is a very brief overview of Patchwork's architecture. 
+
+Patchwork is a little like a classic lego kit - a lot of pieces that can be arranged in various ways to produce unique outcomes. But there are themes throughout all the technology - community, connectivity & safety.
 
 ## Patchwork Dashboard
 The Dashboard is the framework which supports all aspects of Patchwork. By itself, it delivers easy configuration of your server through a user friendly dashboard where Server Admins can manage their server with ease. 
