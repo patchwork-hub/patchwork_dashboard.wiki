@@ -1,7 +1,7 @@
 # Contents
 1. [Home](https://github.com/patchwork-hub/patchwork_dashboard/wiki)
 1. [Overview](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Overview)
-2. [Patchwork Dashboard](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Patchwork-Basic)
+2. [Patchwork Dashboard](https://github.com/patchwork-hub/patchwork_dashboard/wiki/patchwork-dashboard)
 4. [Hubs](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hubs)
 4. [Channels](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels)
 5. [Apps](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Apps) 
