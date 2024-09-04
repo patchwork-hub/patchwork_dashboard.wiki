@@ -30,7 +30,7 @@ For now, Patchwork will only work in conjunction with a Mastodon server but our 
 7. [channel.org](https://github.com/patchwork-hub/patchwork_dashboard/wiki/channel.org)
 8. [Is Patchwork for me?](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Is-Patchwork-for-me%3F)
 9. [The Newsmast Foundation](https://github.com/patchwork-hub/patchwork_dashboard/wiki/The-Newsmast-Foundation)
-10. [Installation guide](https://github.com/patchwork-hub/patchwork_dashboard/wiki/channel.org)
+10. [Installation guide](https://github.com/patchwork-hub/patchwork_dashboard/wiki/installation-guide)
 11. [Contributions](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Contributions)
 12. [Licensing](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Licensing)
 13. [Roadmap](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Roadmap)
