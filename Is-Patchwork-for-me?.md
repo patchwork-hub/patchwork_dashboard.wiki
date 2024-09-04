@@ -31,7 +31,7 @@ Take control of distribution back from Big Tech. Tell your stories your way and 
 
 **Broadcast** - Patchwork offers an easy way to establish yourself in a growing and dynamic market - the social web - and helps you to broadcast your message to Mastodon, Threads, Bluesky & beyond by creating a Channel.
 
-**Community** - Patchwork’s community building features offer new ways to bring a high-engagement audience closer into your orbit. You can bring your readers and writers together in one social space, offering exclusive content, customisable permissions and new ways to get involved.
+**Community** - Channels offer new ways to bring a high-engagement audience closer into your orbit. You can bring your readers and writers together in one social space, offering exclusive content, customisable permissions and new ways to get involved.
 
 **Amplify** - The Amplifier Hub gives your team member’s profiles tags that increases their search visibility in the social web so news junkies can find journalists quickly and get reliable information easily.
 
