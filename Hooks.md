@@ -12,7 +12,7 @@ Which features are enabled.
 Provides any code necessary to make the features work.
 
 ## Channel hook
-The Channel hook makes it possible for users on any app and any server to browse, select and post to any channel. 
+The Channel hook makes it possible for users on any app and any server to browse, select and post to any Channel. 
 
 _Basic level_
 Enabling apps to browse and engage with content on other servers without having to sign in. 
@@ -27,3 +27,4 @@ Introduces Channels fully and allows users to:
 We are also looking into ways to automatically communicate when servers are upgraded and when changes are made (eg. features enabled). The aim is to make this process as simple and unobtrusive for app developers as possible while enabling the full suite of features for users.
 
 ## Apps that support Patchwork
+We will update this section with a list of apps that support Patchwork.
