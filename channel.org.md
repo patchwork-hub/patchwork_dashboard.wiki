@@ -1,5 +1,7 @@
 # Overview
-As an organisation, your experience of Patchwork is guided and informed by our social web accelerator programme, channel.org. Organisations new to the social web are welcome to join channel.org and draw on the insights of the Newsmast Foundation and each other. 
+As an organisation, your experience of Patchwork is guided and informed by our social web accelerator programme, channel.org. Organisations new to the social web are welcome to join channel.org and draw on the insights of the Newsmast Foundation and each other.
+
+channel.org will expand the service as Patchwork grows.
 
 # Programme details
 ## Advisory service
