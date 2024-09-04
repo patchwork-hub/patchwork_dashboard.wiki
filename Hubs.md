@@ -50,11 +50,11 @@ Labels apply not only on your local server but publicly across all servers, mean
 In the future we’ll build on the Amplifier by introducing new features, such as preset tunings.
 
 ## Discovery Hub
-The discovery hub enables server admins and users to browse all visible Patchwork enhanced servers, enabling you to view local timelines, log-in as a guest and more.
+The discovery hub enables server admins and users to browse all visible Patchwork enhanced servers, enabling you to view local timelines, Channels, log-in as a guest and more.
 
-You can browse all Feeds, Channels & public Communities, which can be added to the server as separate timelines.
+You can browse all Feeds & Channels which can be added to the server as separate timelines.
 
-End-users can also browse Feeds, Channels & public Communities and go to the source to view and, if allowed, participate on timelines.
+End-users can also browse Feeds & Channels and go to the source to view and, if allowed, participate on timelines.
 
 ## Newsletter Hub
 Foster a closer, more transparent connection with users on your server by sending regular, custom newsletters.
