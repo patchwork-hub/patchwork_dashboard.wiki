@@ -36,7 +36,7 @@ For now, Patchwork will only work in conjunction with a Mastodon server but our 
 13. [Roadmap](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Roadmap)
 
 # See a Patchwork server in action 
-The full version of Patchwork supports in our flagship service, Newsmast.
+The full version of Patchwork supports our flagship service, Newsmast.
 
 To see all Patchwork has to offer, get Newsmast as a mobile app on iOS & Android. Or go to [newsmast.org](https://newsmast.org/home) for the web experience. You can also get Newsmast for desktop by installing it through the web app.
 
