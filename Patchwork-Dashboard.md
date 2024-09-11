@@ -1,10 +1,10 @@
 Patchwork begins with the Dashboard.
 
-This sits between a Mastodon server and the app that is used to access it, creating layers for plug-ins to modify the server and new experiences for the user. For now, Mastodon is the ActivityPub plumbing Patchwork makes use of, but our ambition is to be platform agnostic. Patchwork enhances a Mastodon server by modifying it with plug-in Ruby Gems, rather than creating a fork.
+This sits between a Mastodon server and the app that is used to access it, creating layers for plug-ins to modify the server and new experiences for the user. For now, Patchwork is only compatible with Mastodon, but our ambition is to be platform agnostic. Patchwork enhances a Mastodon server by modifying it with plug-in Ruby Gems, rather than creating a fork.
 
 The Dashboard enables easy server setup from scratch and a user friendly control panel where Server Admins can manage their server with ease. 
 
-Ruby Gems can be installed and enabled using radio buttons to bring extra features including custom spam & moderation filters, Federation controls, guest sign-in with any Mastodon account and advanced features for your users.
+The Dashboard comes with some additional features pre-installed and ready for you to activate including Federation controls and guest sign-in. Others are available as plug-in Ruby Gems, like advanced post features and content filters.
 
 You can build on top of the Dashboard with Patchwork's community features. This allows you to create dedicated channels in your server with their own rules.
 
@@ -27,7 +27,7 @@ These controls won’t affect your IFTAS blocklists or connections within the Fe
 ### Guest sign in
 Allow anyone with a Mastodon account to participate on your server with guest sign-in. You can control their access and permissions in each Channel, creating levels of engagement and participation.
 
-### Post features
+### Advanced post features
 Additional post features can be enabled by installing the Post Gem. 
 
 Instructions for installing the Post Gem can be found here.
