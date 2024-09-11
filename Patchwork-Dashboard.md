@@ -10,7 +10,7 @@ You can build on top of the Dashboard with Patchwork's community features. This 
 
 ## Enhanced server settings
 ### Spam & moderation filters
-Content filters can be enabled by installing the Content Filters Gem.
+Spam & moderation filters can be enabled by installing the Content Filters Gem. This Gem is also required for Federation controls.
 
 [Installation instructions can be found here](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Installation-guide#content-filters)
 
@@ -19,7 +19,10 @@ Create custom lists of filtered keywords to control what content from the wider 
 ### Sign-up challenge
 You can also add an option for new users to answer a simple question, such as “What colour is grass?” so spam bots can’t easily sign up.
 
-### Federation choices
+### Federation controls
+Federation controls can be enabled by installing the Content Filters Gem. This Gem is also required for Spam & moderation filters.
+
+[Installation instructions can be found here](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Installation-guide#content-filters)
 
 Decide which parts of the social web you want to be connected to - opt in or out of connections to Bluesky, Threads, the Fediverse & nostr.
 
