@@ -70,7 +70,41 @@ Once set up, your Patchwork Dashboard can then be configured through the fronten
 
 # Install gems
 
-Next, expand your server's capabilities by installing plug-ins. 
+Next, expand your server's capabilities by installing plug-ins.
 
 Choose from this list:
 * [Content filters](https://github.com/patchwork-hub/content_filters/blob/main/README.md)
+* [Advanced post features]
+
+## Content filters
+Filter timelines with defined hashtags & keywords, and manage your server's connection to Threads & Bluesky.
+
+1. Add this line to your Mastodon application's Gemfile:
+
+```ruby
+gem "content_filters", git: "https://github.com/patchwork-hub/content_filters"
+```
+
+2. Execute to install the gem:
+```bash
+$ bundle install
+```
+
+3. After installing the gem, restart your application to load it in your application.
+
+## Advanced post features 
+Give users on your server advanced posting options, including custom character limits and text formatting.
+
+1. Add this line to your Mastodon application's Gemfile:
+
+```ruby
+gem "posts", git: "https://github.com/patchwork-hub/posts"
+```
+
+2. Install The gem
+
+```ruby
+bundle install
+```
+
+3. After installing the gem, restart your application to load it in your application.
