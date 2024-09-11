@@ -73,8 +73,8 @@ Once set up, your Patchwork Dashboard can then be configured through the fronten
 Next, expand your server's capabilities by installing plug-ins.
 
 Choose from this list:
-* [Content filters](https://github.com/patchwork-hub/content_filters/blob/main/README.md)
-* [Advanced post features]
+* [Content filters](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Installation-guide#content-filters)
+* [Advanced post features](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Installation-guide#advanced-post-features)
 
 ## Content filters
 Filter timelines with defined hashtags & keywords, and manage your server's connection to Threads & Bluesky.
