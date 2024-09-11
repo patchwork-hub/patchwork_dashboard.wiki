@@ -10,9 +10,13 @@ You can build on top of the Dashboard with Patchwork's community features. This 
 
 ## Enhanced server settings
 ### Spam & moderation filters
+Content filters can be enabled by installing the Content Filters Gem.
 
-Create custom lists of filtered keywords to control what content from the wider network federates and appears on your server.
+[Installation instructions can be found here](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Installation-guide#content-filters)
 
+Create custom lists of filtered keywords to control what content from the wider network federates and appears on your server. Or activate one of our pre-set lists - Spam, Crypto, NSFW and Hate Speech.
+
+### Sign-up challenge
 You can also add an option for new users to answer a simple question, such as “What colour is grass?” so spam bots can’t easily sign up.
 
 ### Federation choices
@@ -30,7 +34,7 @@ Allow anyone with a Mastodon account to participate on your server with guest si
 ### Advanced post features
 Additional post features can be enabled by installing the Post Gem. 
 
-Instructions for installing the Post Gem can be found here.
+[Instructions for installing the Post Gem can be found here.](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Installation-guide#advanced-post-features)
 
 #### Quote posts
 Enable or prevent users from being able to add their thoughts as they share someone else’s post.
