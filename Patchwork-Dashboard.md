@@ -27,19 +27,24 @@ These controls won’t affect your IFTAS blocklists or connections within the Fe
 ### Guest sign in
 Allow anyone with a Mastodon account to participate on your server with guest sign-in. You can control their access and permissions in each Channel, creating levels of engagement and participation.
 
-### Quote posts
+### Post features
+Additional post features can be enabled by installing the Post Gem. 
+
+Instructions for installing the Post Gem can be found here.
+
+####Quote posts
 Enable or prevent users from being able to add their thoughts as they share someone else’s post.
 
-### Local posts
+#### Local posts
 Allow users to publish posts just to your server, fostering a greater sense of community.
 
-### Long posts
+#### Long posts
 Set a custom character limit for posts on the server.
 
 ### Markdown
 Make all text within the server, including user’s posts and bios, are visible to search. Users are able to opt-out if they choose.
 
-### Full text search
+#### Full text search
 Make all text within the server searchable including posts and bios.
 
 ## Patchwork Channels
