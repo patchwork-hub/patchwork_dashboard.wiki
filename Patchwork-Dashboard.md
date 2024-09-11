@@ -32,7 +32,7 @@ Additional post features can be enabled by installing the Post Gem.
 
 Instructions for installing the Post Gem can be found here.
 
-####Quote posts
+#### Quote posts
 Enable or prevent users from being able to add their thoughts as they share someone else’s post.
 
 #### Local posts
