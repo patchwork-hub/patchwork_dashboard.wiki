@@ -49,8 +49,11 @@ Please follow the simple steps below to install Patchwork Dashboard:
 
 4. Generate Mastodon application credentials from your existing Mastodon instance under the "Development" settings, with the following scopes: read, profile, write, follow, and push:
 `MASTODON_APPLICATION_TOKEN=your_mastodon_application_token`
+
 `MASTODON_CLIENT_ID=yur_mastodon_client_id`
+
 `MASTODON_CLIENT_SECRET=your_mastodon_client_secret`
+
 `MASTODON_INSTANCE_URL=https://example.com`
 
 5. Run the docker commands below to build the docker image and run the containers:
