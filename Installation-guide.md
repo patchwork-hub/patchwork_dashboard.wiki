@@ -48,6 +48,7 @@ Please follow the simple steps below to install Patchwork Dashboard:
 `DB_PORT=5432`
 
 4. Generate Mastodon application credentials from your existing Mastodon instance under the "Development" settings, with the following scopes: read, profile, write, follow, and push:
+
 `MASTODON_APPLICATION_TOKEN=your_mastodon_application_token`
 
 `MASTODON_CLIENT_ID=yur_mastodon_client_id`
