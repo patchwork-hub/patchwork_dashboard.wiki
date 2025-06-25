@@ -47,26 +47,32 @@ Please follow the simple steps below to install Patchwork Dashboard:
 
 `DB_PORT=5432`
 
-4. Run the docker commands below to build the docker image and run the containers:
+4. Generate Mastodon application credentials from your existing Mastodon instance under the "Development" settings, with the following scopes: read, profile, write, follow, and push:
+`MASTODON_APPLICATION_TOKEN=your_mastodon_application_token`
+`MASTODON_CLIENT_ID=yur_mastodon_client_id`
+`MASTODON_CLIENT_SECRET=your_mastodon_client_secret`
+`MASTODON_INSTANCE_URL=https://example.com`
+
+5. Run the docker commands below to build the docker image and run the containers:
 
 `$ docker-compose build`
 
 `$ docker-compose up -d`
 
-5. Get inside the docker container to feed necessary data to database:
+6. Get inside the docker container to feed necessary data to database:
 
 `$ docker exec -it patchwork-dashboard bash`
 
-6. Once your are inside the docker container, run below command to feed the data:
+7. Once your are inside the docker container, run below command to feed the data:
 
 `$ RAILS_ENV=production bundle exec rake db:seed`
 
-7. The container is open to port 3001 and you can access the application with ServerIP:3001.
+8. The container is open to port 3001 and you can access the application with ServerIP:3001.
 
-8. To login to the dashboard, run the following script in Rails console:
+9. To create a master admin account with access to the dashboard, run the following script in the Rails console:
 ```ruby
 username = 'MasterAdmin'
-email = 'masteradminexample@example.com'
+email = 'masteradmin@example.com'
 password = 'password'
 
 # Create or update admin account  
@@ -87,7 +93,7 @@ user = User.where(email: email).first_or_initialize(
 user.save!  
 ```
 
-Once set up, your Patchwork Dashboard can then be configured through the frontend application. 
+Once set up, you can log in to the dashboard using the newly created master admin account.
 
 # Install gems
 
