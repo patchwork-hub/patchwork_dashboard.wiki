@@ -73,7 +73,7 @@ Please follow the simple steps below to install Patchwork Dashboard:
 
 8. The container is open to port 3001 and you can access the application with ServerIP:3001.
 
-9. To create a master admin account with access to the dashboard, run the following script in the Rails console:
+9. To create a master admin account with access to the dashboard, run the following code in the Rails console:
 ```ruby
 username = 'MasterAdmin'
 email = 'masteradmin@example.com'
