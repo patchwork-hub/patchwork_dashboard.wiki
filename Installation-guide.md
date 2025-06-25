@@ -66,7 +66,7 @@ Please follow the simple steps below to install Patchwork Dashboard:
 8. To login to the dashboard, run the following script in Rails console:
 ```ruby
 username = 'MasterAdmin'
-email = 'masteradmin@channel.org'
+email = 'masteradmindexample@example.com'
 password = 'password'
 
 # Create or update admin account  
