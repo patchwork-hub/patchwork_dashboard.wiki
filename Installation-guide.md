@@ -66,16 +66,19 @@ To fully activate your Patchwork Dashboard, add an API key by following below st
 
 ## 3. Plug-ins installation
 Next, expand your server's capabilities by installing following plug-ins in your Mastodon instance.
+Below setup assumes that you have setup your Mastodon instance from source.
+All the four plug-ins are mandatory to install in your Mastodon instance.
 
 * [Accounts](https://github.com/patchwork-hub/accounts)
 * [Content filters](https://github.com/patchwork-hub/content_filters)
+    Filter timelines with defined hashtags & keywords
 * [Conversations](https://github.com/patchwork-hub/conversations)
 * [Posts](https://github.com/patchwork-hub/posts)
 
 ## Content filters
-Filter timelines with defined hashtags & keywords, and manage your server's connection to Threads & Bluesky.
+, and manage your server's connection to Threads & Bluesky.
 
-1. Add this line to your Mastodon application's Gemfile:
+
 
 ```ruby
 gem "content_filters", git: "https://github.com/patchwork-hub/content_filters"
