@@ -39,8 +39,8 @@ Additional post features can be enabled by installing the Post Gem.
 
 [Instructions for installing the Post Gem can be found here.](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Installation-guide#advanced-post-features)
 
-#### Local posts
-Allow users to publish posts just to your server, fostering a greater sense of community.
+#### Quote posts
+Enable or prevent users from being able to add their thoughts as they share someone else’s post.
 
 #### Long posts
 Set a custom character limit for posts on the server.
