@@ -18,11 +18,12 @@ This is the core of Patchwork’s frame, introducing new features itself to make
 * Up & running a Mastodon instance
 * Ruby v3.3.0
 
-1. Download Patchwork Dashboard repository:
-There are two flavors of Patchwork Dashboard: Basic and MVP.
-Download the latest release of Patchwork Dashboard Basic from [this](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-basic) link.
-or
-Download the latest release of Patchwork Dashboard MVP from [this](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-mvp) link.
+1. Download Patchwork Dashboard repository:  
+
+    There are two flavors of Patchwork Dashboard: Basic and MVP.  
+    Download the latest release of Patchwork Dashboard Basic from [this](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-basic) link.  
+    or  
+    Download the latest release of Patchwork Dashboard MVP from [this](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-mvp) link.  
 
 2. Create .env file by copying the .env.sample file:
 
