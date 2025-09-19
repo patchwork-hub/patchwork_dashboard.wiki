@@ -103,4 +103,11 @@ $ bundle exec rails db:migrate
 bundle exec rake content_filters:install
 ```
 
+6. Add below environment keys to your Mastodon instance:
+```yaml
+AUTO_FOLLOW_ENABLED=false
+ALT_TEXT_ENABLED=false
+BOOST_POST_ENABLED=false 
+```
+
 5. After then, restart your application to load the gems.
