@@ -69,19 +69,25 @@ Next, expand your server's capabilities by installing following plug-ins in your
 Below setup assumes that you have setup your Mastodon instance from source.
 All the four plug-ins are mandatory to install in your Mastodon instance.
 
-* [Accounts](https://github.com/patchwork-hub/accounts)
-* [Content filters](https://github.com/patchwork-hub/content_filters)
-    Filter timelines with defined hashtags & keywords
-* [Conversations](https://github.com/patchwork-hub/conversations)
-* [Posts](https://github.com/patchwork-hub/posts)
+- [Accounts](https://github.com/patchwork-hub/accounts)  
+  Filter timelines with defined hashtags & keywords.
 
-## Content filters
-, and manage your server's connection to Threads & Bluesky.
+- [Content filters](https://github.com/patchwork-hub/content_filters)  
+  Filter timelines with defined hashtags & keywords.
+
+- [Conversations](https://github.com/patchwork-hub/conversations)  
+  Filter timelines with defined hashtags & keywords.
+
+- [Posts](https://github.com/patchwork-hub/posts)  
+  Filter timelines with defined hashtags & keywords.
 
 
-
+1. Add the ruby gems in the Gemfile of your Mastodon instance:
 ```ruby
+gem "accounts", git: "https://github.com/patchwork-hub/accounts/"
 gem "content_filters", git: "https://github.com/patchwork-hub/content_filters"
+gem "conversations", git: "https://github.com/patchwork-hub/conversations"
+gem "posts", git: "https://github.com/patchwork-hub/posts"
 ```
 
 2. Execute to install the gem:
@@ -100,10 +106,15 @@ Give users on your server advanced posting options, including custom character l
 gem "posts", git: "https://github.com/patchwork-hub/posts"
 ```
 
-2. Install The gem
+2. Install the gems
 
-```ruby
+```bash
 bundle install
 ```
 
-3. After installing the gem, restart your application to load it in your application.
+3. Run the gem setup command:
+```bash
+bundle exec rake content_filters:install
+```
+
+4. After then, restart your application to load the gems.
