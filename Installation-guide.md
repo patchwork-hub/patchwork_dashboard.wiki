@@ -18,11 +18,7 @@ This is the core of Patchwork’s frame, introducing new features itself to make
 * Up & running a Mastodon instance
 * Ruby v3.3.0
 
-1. Clone this repository (Patchwork Dashboard) in your server:
-
-```bash
-git clone git@github.com:patchwork-hub/patchwork_dashboard.git
-```
+1. Down the latest release of Patchwork Dashboard from [this](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-mvp) link.
 
 2. Create .env file by copying the .env.sample file:
 
