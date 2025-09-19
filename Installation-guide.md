@@ -12,7 +12,7 @@ This is the core of Patchwork’s frame, introducing new features itself to make
 
 # Dashboard installation guide
 
-1. Installing Patchwork Dashboard from source-code
+## 1. Installing Patchwork Dashboard from source-code
 
 1. Clone this repository (Patchwork Dashboard) in your server:
 
@@ -48,7 +48,8 @@ bundle exec rails db:seed
 bundle exec rails s -p 3002
 ```
 
-2. To fully activate your Patchwork Dashboard, add an API key by following below steps:
+## 2. Activate Patchwork Dashboard
+To fully activate your Patchwork Dashboard, add an API key by following below steps:
 1. Generate an API key
     1. Go to [Patchwork Hub](https://hub.patchwork.online/), register a new account and verify it.
     2. Once you have verified it, generate an API key on the landing page of the Patchwork Hub.
@@ -59,7 +60,8 @@ bundle exec rails s -p 3002
    3. In the API key page, add the Key and Secret values generated from the Patchwork Hub.
    4. After entering the credential, the Patchwork Dashboard is fully activated.
 
-3. Next, expand your server's capabilities by installing plug-ins.
+## 3. Plug-ins installation
+Next, expand your server's capabilities by installing plug-ins.
 
 Choose from this list:
 * [Content filters](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Installation-guide#content-filters)
