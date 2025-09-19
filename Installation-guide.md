@@ -90,29 +90,12 @@ gem "conversations", git: "https://github.com/patchwork-hub/conversations"
 gem "posts", git: "https://github.com/patchwork-hub/posts"
 ```
 
-2. Execute to install the gem:
+2. Run the bundle command to install the gems:
 ```bash
 $ bundle install
 ```
 
-3. After installing the gem, restart your application to load it in your application.
-
-## Advanced post features 
-Give users on your server advanced posting options, including custom character limits and text formatting.
-
-1. Add this line to your Mastodon application's Gemfile:
-
-```ruby
-gem "posts", git: "https://github.com/patchwork-hub/posts"
-```
-
-2. Install the gems
-
-```bash
-bundle install
-```
-
-3. Run the gem setup command:
+3. Run the gem setup command for the necessary setup:
 ```bash
 bundle exec rake content_filters:install
 ```
