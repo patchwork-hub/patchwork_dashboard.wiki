@@ -17,9 +17,7 @@ Please follow the simple steps below to install Patchwork Dashboard:
 
 1. Clone this repository (Patchwork Dashboard) in your server:
 
-`git clone`
-
-`git@github.com:patchwork-hub/patchwork_dashboard.git`
+`git clone git@github.com:patchwork-hub/patchwork_dashboard.git`
 
 2. Create .env file by copying the .env.sample file:
 
