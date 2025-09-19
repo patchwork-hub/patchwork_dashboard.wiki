@@ -3,7 +3,7 @@ End users on a Patchwork enhanced server are supported with a full suite of desk
 
 For the fullest and most immediate experience, end-users can get everything Patchwork has to offer through these native apps. 
 
-Other fediverse apps will be able to benefit from Patchwork’s enhancements but the timescale for this is not controlled by us. Please see the section on [Hooks](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hooks) for more detail.
+Other fediverse apps will be able to benefit from Patchwork’s enhancements but the timescale for this is not controlled by us.
 
 The Newsmast Foundation has built these apps with care, focusing on celebrating connections and communities, and dropping addictive algorithms and engagement hunting. 
 
