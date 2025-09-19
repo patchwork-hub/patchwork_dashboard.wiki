@@ -65,11 +65,12 @@ To fully activate your Patchwork Dashboard, add an API key by following below st
    4. After entering the credential, the Patchwork Dashboard is fully activated.
 
 ## 3. Plug-ins installation
-Next, expand your server's capabilities by installing plug-ins.
+Next, expand your server's capabilities by installing following plug-ins in your Mastodon instance.
 
-Choose from this list:
-* [Content filters](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Installation-guide#content-filters)
-* [Advanced post features](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Installation-guide#advanced-post-features)
+* [Accounts](https://github.com/patchwork-hub/accounts)
+* [Content filters](https://github.com/patchwork-hub/content_filters)
+* [Conversations](https://github.com/patchwork-hub/conversations)
+* [Posts](https://github.com/patchwork-hub/posts)
 
 ## Content filters
 Filter timelines with defined hashtags & keywords, and manage your server's connection to Threads & Bluesky.
