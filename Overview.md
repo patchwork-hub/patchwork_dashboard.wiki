@@ -20,9 +20,6 @@ Connect your Channels hosted on your server with the wider social web and bring 
 ## Patchwork App
 End-users on Patchwork servers are supported with a full suite of apps for desktop, web, iOS & Android straight out of the box. These are built with Patchwork in mind, offering the fullest experience - celebrating connections and communities, and dropping addictive algorithms and engagement hunting.
 
-## Patchwork Hooks
-Hooks are small code changes that can be made to any Fediverse app which will allow them to process and render the unique features of a Patchwork enhanced server. This means end-users can still get the benefits of Patchwork features from their favourite app.
-
 ## channel.org
 We offer a membership service, channel.org, to help you discover, understand & get the most out of the social web.
 
