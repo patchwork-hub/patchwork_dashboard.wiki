@@ -65,9 +65,7 @@ To fully activate your Patchwork Dashboard, add an API key by following below st
    4. After entering the credential, the Patchwork Dashboard is fully activated.
 
 ## 3. Plug-ins installation
-Next, expand your server's capabilities by installing following plug-ins in your Mastodon instance.
-Below setup assumes that you have setup your Mastodon instance from source.
-All the four plug-ins are mandatory to install in your Mastodon instance.
+Next, expand your server’s capabilities by installing the following plug-ins in your Mastodon instance. This setup assumes that you have installed Mastodon from source. All four plug-ins are mandatory for your instance.
 
 - [Accounts](https://github.com/patchwork-hub/accounts)  
   Filter timelines with defined hashtags & keywords.
