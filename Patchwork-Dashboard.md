@@ -45,7 +45,7 @@ Enable or prevent users from being able to add their thoughts as they share some
 #### Long posts
 Set a custom character limit for posts on the server.
 
-### Full text search
+#### Full text search******
 Make all text within the server, including user’s posts and bios, are visible to search. Users are able to opt-out if they choose.
 
 ## Patchwork Channels
