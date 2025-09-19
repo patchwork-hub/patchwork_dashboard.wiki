@@ -1,7 +1,7 @@
 # Overview
 Expand your server’s capabilities by installing the following plug-ins in your Mastodon instance.
 
-## Accounts](https://github.com/patchwork-hub/accounts)
+## [Accounts](https://github.com/patchwork-hub/accounts)
 A Ruby on Rails plugin that adds custom account management, push notifications, and authentication overrides to Mastodon instance.
 
 ## [Content filters](https://github.com/patchwork-hub/content_filters)
