@@ -68,16 +68,16 @@ To fully activate your Patchwork Dashboard, add an API key by following below st
 Next, expand your server’s capabilities by installing the following plug-ins in your Mastodon instance. This setup assumes that you have installed Mastodon from source. All four plug-ins are mandatory for your instance.
 
 - [Accounts](https://github.com/patchwork-hub/accounts)  
-  Filter timelines with defined hashtags & keywords.
+  A Ruby on Rails plugin that adds custom account management, push notifications, and authentication overrides to Mastodon instance.
 
 - [Content filters](https://github.com/patchwork-hub/content_filters)  
-  Filter timelines with defined hashtags & keywords.
+  A Ruby on Rails plugin that filters Mastodon timelines by defined keywords and hashtags.
 
 - [Conversations](https://github.com/patchwork-hub/conversations)  
-  Filter timelines with defined hashtags & keywords.
+  A Ruby on Rails plugin that extends Mastodon conversations with custom API endpoints and mobile app functionality.
 
 - [Posts](https://github.com/patchwork-hub/posts)  
-  Filter timelines with defined hashtags & keywords.
+  A Ruby on Rails plugin that enhances Mastodon’s posting features with customizable character limits, draft management, quote posts, and automatic ALT text generation.
 
 
 1. Add the ruby gems in the Gemfile of your Mastodon instance:
