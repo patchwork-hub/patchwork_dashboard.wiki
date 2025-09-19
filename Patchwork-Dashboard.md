@@ -45,11 +45,8 @@ Allow users to publish posts just to your server, fostering a greater sense of c
 #### Long posts
 Set a custom character limit for posts on the server.
 
-### Markdown
+### Full text search
 Make all text within the server, including user’s posts and bios, are visible to search. Users are able to opt-out if they choose.
-
-#### Full text search
-Make all text within the server searchable including posts and bios.
 
 ## Patchwork Channels
 Make and display local, server-run Channels, creating dedicated spaces with their own rules for certain conversations and topics. These can be populated with content from the wider Fediverse and social web, using hashtags and relays.
