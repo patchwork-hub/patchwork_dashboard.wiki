@@ -20,7 +20,7 @@ For now, Patchwork will only work in conjunction with a Mastodon server but our 
 # Contents
 1. [Home](https://github.com/patchwork-hub/patchwork_dashboard/wiki)
 1. [Overview](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Overview)
-2. [Patchwork Basic](https://github.com/patchwork-hub/patchwork_dashboard/wiki/patchwork-dashboard)
+2. [Patchwork Dashboard](https://github.com/patchwork-hub/patchwork_dashboard/wiki/patchwork-dashboard)
 3. [Hubs](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hubs)
 4. [Channels](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels)
 5. [Apps](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Apps) 
