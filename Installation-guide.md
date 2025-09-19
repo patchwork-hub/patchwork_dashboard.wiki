@@ -93,9 +93,14 @@ gem "posts", git: "https://github.com/patchwork-hub/posts"
 $ bundle install
 ```
 
-3. Run the gem setup command for the necessary setup:
+3. Run migration command:
+```bash
+$ bundle exec rails db:migrate
+```
+
+4. Run the gem setup command for the necessary setup:
 ```bash
 bundle exec rake content_filters:install
 ```
 
-4. After then, restart your application to load the gems.
+5. After then, restart your application to load the gems.
