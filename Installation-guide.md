@@ -38,27 +38,26 @@ bundle install
 bundle exec rails db:migrate
 ```
 
-5. Import required data and create a master admin account:
+6. Import required data and create a master admin account:
 ```bash
 bundle exec rails db:seed
 ```
 
-6. Start your server(change the port number according to your need):
+7. Start your server(change the port number according to your need):
 ```bash
 bundle exec rails s -p 3002
 ```
 
 To fully activate your Patchwork Dashboard, add an API key by following below steps:
 1. Generate an API key
- 1.1 Go to [Patchwork Hub](https://hub.patchwork.online/), register a new account and verify it.
- 1.2 Once you have verified it, generate an API key on the landing page of the Patchwork Hub.
+    1. Go to [Patchwork Hub](https://hub.patchwork.online/), register a new account and verify it.
+    2. Once you have verified it, generate an API key on the landing page of the Patchwork Hub.
 
 2. Add the generated API key in your Patchwork Dashboard
- 2.1 Login to your Patchwork Dashboard with the master admin account.
- 2.2 On the left-side menu, click the "API key".
- 2.3 In the API key page, add the Key and Secret values generated from the Patchwork Hub.
- 2.4 After entering the credential, the Patchwork Dashboard is fully activated.
-
+    1. Login to your Patchwork Dashboard with the master admin account.
+    2. On the left-side menu, click the "API key".
+    3. In the API key page, add the Key and Secret values generated from the Patchwork Hub.
+    4. After entering the credential, the Patchwork Dashboard is fully activated.
 
 Next, expand your server's capabilities by installing plug-ins.
 
