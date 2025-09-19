@@ -29,26 +29,6 @@ You can also create your own custom lists and browse lists created by other admi
 ### Live blocklist
 Control which servers your connected to in the wider network with deny lists that block all posts from specific servers.
 
-## Amplifier Hub
-Empower end users to fine tune their timelines and filter by post type, time and more. 
-
-This feature is still being developed, but our ambition is that this will ensure users can easily access reliable information and curate their experience without exploitative algorithms.
-
-### Post type
-Choose whether to hide or show reposts, replies and original posts.
-
-### Rewind
-Rewind your timeline up to 24 hours to make sure you don’t miss anything.
-
-### Labels
-Users can apply optional, self-determined amplification labels to their bios and posts, giving them opportunities to boost their discoverability. 
-
-Labels can cover different content types, sources and voices so that timelines can be searched or screened by label, allowing “Journalists,” “Blogs” or “Publications” to surface.
-
-Labels apply not only on your local server but publicly across all servers, meaning a labeled “Journalist” will have their content amplified across Patchwork enhanced servers, wherever users tune their timeline.
-
-In the future we’ll build on the Amplifier by introducing new features, such as preset tunings.
-
 ## Discovery Hub
 The discovery hub enables server admins and users to browse all visible Patchwork enhanced servers, enabling you to view local timelines, Channels, log-in as a guest and more.
 
@@ -67,15 +47,6 @@ Alongside newsletters from server admins, users can choose to get regular update
 
 The Newsletter Hub is built & delivered in cooperation with newsletter specialists Hive. 
 
-## Themes Hub
-Browse a variety of themes for your server’s Web UI to give it the flavour you want.
-
-The themes available include:
-* Mastodon
-* Newsmast
-* Mastodon Bird UI (developed by ronilaukkarinen)
-* Tangerine UI (developed by niléane)
-
 ## Analytics Hub
 Please note, this Hub won’t be available on release.
 
@@ -90,7 +61,6 @@ All data is anonymised and aggregated across the whole server.
 
 
 ## Plug-in Hub
-Please note, this Hub won’t be available on release.
 
 We’re opening Patchwork up to contributions of unique patches created by the wider Patchwork, Fediverse and social web community.
 
