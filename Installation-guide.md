@@ -12,54 +12,52 @@ This is the core of Patchwork’s frame, introducing new features itself to make
 
 # Dashboard installation guide
 
-Please follow the simple steps below to install Patchwork Dashboard:
+1. Installing Patchwork Dashboard from source-code
+    1. Clone this repository (Patchwork Dashboard) in your server:
 
+        ```bash
+        git clone git@github.com:patchwork-hub/patchwork_dashboard.git
+        ```
 
-1. Clone this repository (Patchwork Dashboard) in your server:
-
-```bash
-git clone git@github.com:patchwork-hub/patchwork_dashboard.git
-```
-
-2. Create .env file by copying the .env.sample file:
+    2. Create .env file by copying the .env.sample file:
 
 ```bash
 cp .env.sample .env
 ```
 
-3. Read the comments mentioned in the ENV file thoroughly and configure the environment accordingly.
+    3. Read the comments mentioned in the ENV file thoroughly and configure the environment accordingly.
 
-4. Install the gems:
+    4. Install the gems:
 ```bash
 bundle install
 ```
-5. Run database migrations:
+    5. Run database migrations:
 ```bash
 bundle exec rails db:migrate
 ```
 
-6. Import required data and create a master admin account:
+    6. Import required data and create a master admin account:
 ```bash
 bundle exec rails db:seed
 ```
 
-7. Start your server(change the port number according to your need):
+    7. Start your server(change the port number according to your need):
 ```bash
 bundle exec rails s -p 3002
 ```
 
-To fully activate your Patchwork Dashboard, add an API key by following below steps:
-1. Generate an API key
-    1. Go to [Patchwork Hub](https://hub.patchwork.online/), register a new account and verify it.
-    2. Once you have verified it, generate an API key on the landing page of the Patchwork Hub.
+2. To fully activate your Patchwork Dashboard, add an API key by following below steps:
+  1. Generate an API key
+      1. Go to [Patchwork Hub](https://hub.patchwork.online/), register a new account and verify it.
+      2. Once you have verified it, generate an API key on the landing page of the Patchwork Hub.
 
-2. Add the generated API key in your Patchwork Dashboard
+ 2. Add the generated API key in your Patchwork Dashboard
     1. Login to your Patchwork Dashboard with the master admin account.
     2. On the left-side menu, click the "API key".
     3. In the API key page, add the Key and Secret values generated from the Patchwork Hub.
     4. After entering the credential, the Patchwork Dashboard is fully activated.
 
-Next, expand your server's capabilities by installing plug-ins.
+3. Next, expand your server's capabilities by installing plug-ins.
 
 Choose from this list:
 * [Content filters](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Installation-guide#content-filters)
