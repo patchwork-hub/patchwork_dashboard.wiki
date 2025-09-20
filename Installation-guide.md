@@ -113,11 +113,11 @@ BOOST_POST_ENABLED=false
 
 5. After then, restart your application to load the gems.
 
-## 2. Installing Patchwork Dashboard from docker image
+## 2. Installing Patchwork Dashboard using a Docker image
 
-### 2.1 Installing Patchwork Dashboard Basic from docker image
+### 2.1 Installing the Patchwork Dashboard (Basic) using a Docker image
 Please follow [this](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_BASIC_FLAVOR.md) guide to install Patchwork Dashboard Basic.
 
 
-### 2.2 Installing Patchwork Dashboard MVP from docker image
+### 2.2 Installing the Patchwork Dashboard (MVP) using a Docker image
 Please follow [this](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_MVP_FLAVOR.md) guide to install Patchwork Dashboard MVP.
