@@ -120,4 +120,4 @@ Please follow [this](https://github.com/patchwork-hub/patchwork_dashboard/blob/m
 
 
 ### 2.2 Installing Patchwork Dashboard MVP from docker image
-Please follow [this](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_MVP_FLAVOR.md) guide to install Patchwork Dashboard Basic.
+Please follow [this](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_MVP_FLAVOR.md) guide to install Patchwork Dashboard MVP.
