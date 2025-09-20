@@ -14,6 +14,8 @@ This is the core of Patchwork’s frame, introducing new features itself to make
 
 ## 1. Installing Patchwork Dashboard from source-code
 
+### 1.1 Project setup
+
 **Pre-requisites**
 * Up & running a Mastodon instance
 * Ruby v3.3.0
