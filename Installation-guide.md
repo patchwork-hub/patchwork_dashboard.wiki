@@ -53,7 +53,7 @@ bundle exec rails db:seed
 bundle exec rails s -p 3002
 ```
 
-## 2. Activate Patchwork Dashboard
+### 1.2 Activate Patchwork Dashboard
 To fully activate your Patchwork Dashboard, add an API key by following below steps:
 1. Generate an API key
     1. Go to [Patchwork Hub](https://hub.patchwork.online/), register a new account and verify it.
@@ -65,7 +65,7 @@ To fully activate your Patchwork Dashboard, add an API key by following below st
    3. In the API key page, add the Key and Secret values generated from the Patchwork Hub.
    4. After entering the credential, the Patchwork Dashboard is fully activated.
 
-## 3. Plug-ins installation
+### 1.3 Plug-ins installation
 Next, expand your server’s capabilities by installing the following plug-ins in your Mastodon instance. This setup assumes that you have installed Mastodon from source. All four plug-ins are mandatory for your instance.
 
 - [Accounts](https://github.com/patchwork-hub/accounts)  
@@ -112,3 +112,12 @@ BOOST_POST_ENABLED=false
 ```
 
 5. After then, restart your application to load the gems.
+
+## 2. Installing Patchwork Dashboard from docker image
+
+### 2.1 Installing Patchwork Dashboard Basic from docker image
+Please follow [this](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_BASIC_FLAVOR.md) guide to install Patchwork Dashboard Basic.
+
+
+### 2.2 Installing Patchwork Dashboard MVP from docker image
+Please follow [this](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_MVP_FLAVOR.md) guide to install Patchwork Dashboard Basic.
