@@ -1,4 +1,4 @@
-Patchwork is a framework to add a suite of plug-ins to a Mastodon server, creating layers between the underlying plumbing of Mastodon and the frontend app used by a user to access it (usually also Mastodon).
+Patchwork is a framework to add a suite of plug-ins to a Mastodon server, creating layers between the underlying plumbing of Mastodon and the frontend app used by a user to access it.
 
 Before running Patchwork, please ensure you have set up a Mastodon server and it is running properly.
 
@@ -8,11 +8,20 @@ Patchwork begins with the Dashboard.
 
 Once your Mastodon server is up and running, please begin with this repository to set up the Patchwork Dashboard. 
 
-This is the core of Patchwork’s frame, introducing new features itself to make your server more powerful, and allowing you to install additional Patchwork plug-ins with ease. 
+This is the core of Patchwork’s frame, introducing new features itself to make your server more powerful, and allowing you to install additional Patchwork plug-ins with ease.
+
+There are two flavours of Patchwork. Patchwork Basic and Patchwork MVP.
+
+You can install the dashboard from source-code or using a Docker image. 
+
+To install from source-code, please see the instructions on below.
+
+To install Patchwork using a Docker image, please use the guides for Patchwork Basic [here](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_BASIC_FLAVOR.md) and Patchwork MVP [here](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_MVP_FLAVOR.md). Dashboard Basic using a Docker image
+
 
 # Dashboard installation guide
 
-## 1. Installing Patchwork Dashboard from source-code
+## Installing Patchwork Dashboard from source-code
 
 ### 1.1 Project setup
 
@@ -22,10 +31,10 @@ This is the core of Patchwork’s frame, introducing new features itself to make
 
 1. Download Patchwork Dashboard repository:  
 
-    There are two flavors of Patchwork Dashboard: Basic and MVP.  
-    Download the latest release of Patchwork Dashboard Basic from [this](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-basic) link.  
+    There are two flavours of Patchwork Dashboard: Basic and MVP.  
+    Download the latest release of Patchwork Dashboard Basic from [here](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-basic).  
     or  
-    Download the latest release of Patchwork Dashboard MVP from [this](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-mvp) link.  
+    Download the latest release of Patchwork Dashboard MVP from [here](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-mvp).  
 
 2. Create .env file by copying the .env.sample file:
 
@@ -68,7 +77,9 @@ To fully activate your Patchwork Dashboard, add an API key by following below st
    4. After entering the credential, the Patchwork Dashboard is fully activated.
 
 ### 1.3 Plug-ins installation
-Next, expand your server’s capabilities by installing the following plug-ins in your Mastodon instance. This setup assumes that you have installed Mastodon from source. All four plug-ins are mandatory for your instance.
+In order to expand your server’s capabilities and let its unique features interface with apps, you must install the following plug-ins in your *Mastodon instance*. This is an essential step. If you do not do this, key features enabled by Patchwork will not be usable on your server or your client.
+
+This setup assumes that you have installed Mastodon from source. All four plug-ins are mandatory for your instance.
 
 - [Accounts](https://github.com/patchwork-hub/accounts)  
   A Ruby on Rails plugin that adds custom account management, push notifications, and authentication overrides to Mastodon instance.
@@ -83,7 +94,7 @@ Next, expand your server’s capabilities by installing the following plug-ins i
   A Ruby on Rails plugin that enhances Mastodon’s posting features with customizable character limits, draft management, quote posts, and automatic ALT text generation.
 
 
-1. Add the ruby gems in the Gemfile of your Mastodon instance:
+1. Connect to your Mastodon instance's server, access the installation files and locate the Gemfile. Add the ruby gems below to the Gemfile:
 ```ruby
 gem "accounts", git: "https://github.com/patchwork-hub/accounts/"
 gem "content_filters", git: "https://github.com/patchwork-hub/content_filters"
@@ -113,13 +124,4 @@ ALT_TEXT_ENABLED=false
 BOOST_POST_ENABLED=false 
 ```
 
-5. After then, restart your application to load the gems.
-
-## 2. Installing Patchwork Dashboard using a Docker image
-
-### 2.1 Installing the Patchwork Dashboard (Basic) using a Docker image
-Please follow [this](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_BASIC_FLAVOR.md) guide to install Patchwork Dashboard Basic.
-
-
-### 2.2 Installing the Patchwork Dashboard (MVP) using a Docker image
-Please follow [this](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_MVP_FLAVOR.md) guide to install Patchwork Dashboard MVP.
+5. After that, restart your application to load the gems.
