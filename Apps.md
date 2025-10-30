@@ -1,13 +1,24 @@
 # Overview
+[Jump to the installation guide](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Apps#installation-guide)
+
 The Newsmast Foundation offers a white labelled app service, based on our best-in-class Mastodon client.
 
 We partner with communities to deploy the app according to their needs.
 
-The app offers a smooth experience and enables users to make the most of Patchwork’s features.
+[Is Patchwork for me?]( )
+
+The app offers a smooth user experience and enables users to make the most of Patchwork’s features.
+
+## Our partners
+We have supported several communities in getting their own apps up and running, including existing Mastodon servers.
+
+We also run [Channel.org](https://home.channel.org/) - a service building social media solutions, including apps, for news publishers, campaign groups, place-based communities and academic institutions.
 
 ## Installation guide
 
-In order to expand your server’s capabilities and let its unique features interface with apps, you must install the following plug-ins in your *Mastodon instance*. This is an essential step. If you do not do this, key features enabled by Patchwork will not be usable by users of your app.
+This installation guide is for communities that control their own Mastodon server **and** are in the process of deploying a white-label app with the support of The Newsmast Foundation. 
+
+In order to enable The Newsmast Foundation's apps to work, you must install the following plug-ins in *your Mastodon instance*. This is an essential step. If you do not do this, key features will not be usable by users of your app.
 
 This setup assumes that you have installed Mastodon from source. All four plug-ins are mandatory for your instance.
 
@@ -51,7 +62,7 @@ bundle exec rake content_filters:install
 ```yaml
 AUTO_FOLLOW_ENABLED=false
 ALT_TEXT_ENABLED=false
-BOOST_POST_ENABLED=false 
+BOOST_POST_ENABLED=false
 ```
 
 5. After that, restart your application to load the gems.
