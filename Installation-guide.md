@@ -72,7 +72,7 @@ To fully activate your Patchwork Dashboard, add an API key by following below st
    4. After entering the credential, the Patchwork Dashboard is fully activated.
 
 ### 1.3 Plug-ins installation
-In order to expand your server’s capabilities and let its unique features interface with apps, you must install the following plug-ins in your *Mastodon instance*. This is an essential step. If you do not do this, key features enabled by Patchwork will not be usable on your server or your client.
+In order to expand your server’s capabilities and let its unique features interface with apps, you must install the following plug-ins in your *Mastodon instance*. This is an essential step. If you do not do this, key features enabled by Patchwork will not be usable by users on your server.
 
 This setup assumes that you have installed Mastodon from source. All four plug-ins are mandatory for your instance.
 
