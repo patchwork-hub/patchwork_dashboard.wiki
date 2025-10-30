@@ -17,9 +17,9 @@ Channels are:
 The Channel creation wizard in the dashboard offers a step by step guide to creating Channels.
 
 ## Installation guide
-_Please note, by installing Channels you will install an enhanced version of the Patchwork Dashboard and gain access to all its features. You do not need to install the dashboard separately._
+_Please note, by installing Patchwork Channels you will install an enhanced version of the Patchwork Dashboard and gain access to all its features. You do not need to install the dashboard separately._
 
-You can install Patchwork from source-code or using a Docker image. To install from source-code, please see the instructions on below. To install Patchwork using a Docker image, please use the guides [here](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_MVP_FLAVOR.md).
+You can install Patchwork Channels from source-code or using a Docker image. To install from source-code, please see the instructions on below. To install Patchwork Channels using a Docker image, please use the guides [here](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_MVP_FLAVOR.md).
 
 ### 1.1 Project setup
 
@@ -27,9 +27,9 @@ You can install Patchwork from source-code or using a Docker image. To install f
 * Up & running a Mastodon instance
 * Ruby v3.3.0
 
-1. Download Patchwork Dashboard repository:  
+1. Download Patchwork Channels repository:  
 
-    Download the latest release of Patchwork Dashboard Basic from [here](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-mvp).   
+    Download the latest release of Patchwork Channels Basic from [here](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-mvp).   
 
 2. Create .env file by copying the .env.sample file:
 
