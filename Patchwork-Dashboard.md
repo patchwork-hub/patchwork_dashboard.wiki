@@ -81,9 +81,9 @@ To fully activate your Patchwork Dashboard, add an API key by following below st
    4. After entering the credential, the Patchwork Dashboard is fully activated.
 
 ### 1.3 Plug-ins installation
-In order to expand your server’s capabilities and let its unique features interface with apps, you must install the following plug-ins in your *Mastodon instance*. This is an essential step. If you do not do this, key features enabled by Patchwork will not be usable by users on your server.
+In order to enable The Newsmast Foundation's apps to work, you need to install the following plug-ins in your Mastodon instance as required to deliver the associated features in the app. This is an essential step to deliver these features to your users. The version of the app you install needs to be matched to these Gems, to ensure that the app works as expected.
 
-This setup assumes that you have installed Mastodon from source. All four plug-ins are mandatory for your instance.
+This setup assumes that you have installed Mastodon from source.
 
 - [Accounts](https://github.com/patchwork-hub/accounts)  
   A Ruby on Rails plugin that adds custom account management, push notifications, and authentication overrides to Mastodon instance.
