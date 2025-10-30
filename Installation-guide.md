@@ -29,7 +29,6 @@ To install Patchwork using a Docker image, please use the guides for Patchwork B
 
 1. Download Patchwork Dashboard repository:  
 
-    There are two flavours of Patchwork Dashboard: Basic and MVP.  
     Download the latest release of Patchwork Dashboard Basic from [here](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-basic).  
     or  
     Download the latest release of Patchwork Dashboard MVP from [here](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-mvp).  
