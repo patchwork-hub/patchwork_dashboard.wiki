@@ -1,69 +1,120 @@
-Patchwork begins with the Dashboard.
+[Jump to installation guide]
 
-This sits between a Mastodon server and the app that is used to access it, creating layers for plug-ins to modify the server and new experiences for the user. For now, Patchwork is only compatible with Mastodon, but our ambition is to be platform agnostic. Patchwork enhances a Mastodon server by modifying it with plug-in Ruby Gems, rather than creating a fork.
+The dashboard makes it easier to manage your Mastodon instance, and gives you more control. It also enhances the experience of users on your server by bringing additional features.
 
-The Dashboard enables easy server setup from scratch and a user friendly control panel where Server Admins can manage their server with ease. 
+## Dashboard features:
+**Opt users in to search**
+By default, Mastodon users have to opt-in to allowing their profile and public posts to be indexed during searches. Patchwork enables the admin to choose whether all new users are opted-in to Search when they join. Users can always opt out if they choose.
+**Custom post length**
+Choose the maximum number of characters you want a post to be.
+**Auto-Bluesky bridge**
+Automatically bridge new users to Bluesky via Bridgy Fed. Users can always opt out if they choose. Please note, bridging takes place two weeks after the account has been created.
+**Spam block**
+Block spam posts arriving on your server from the federated network. Filters identify keywords or phrases associated with spam in a post. Create your own list for customised filters.
+**Content filters**
+Block harmful content arriving on your server from the federated network. Filters identify keywords or phrases in lists of words for specific harms eg. NSFW, Hate speech etc. Each list can be toggled on or off. Create your own list for customised filters.
+**Customise email branding**
+Replace the Mastodon logo in automatic emails with your own. This feature allows you to add your own header image, footer image and accent colour.
 
-The Dashboard comes with some additional features pre-installed and ready for you to activate including Federation controls and guest sign-in. Others are available as plug-in Ruby Gems, like advanced post features and content filters.
+## Installation guide
+You can install Patchwork from source-code or using a Docker image. To install from source-code, please see the instructions on below. To install Patchwork using a Docker image, please use the guides [here](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_BASIC_FLAVOR.md).
 
-You can build on top of the Dashboard with Patchwork's community features. This allows you to create dedicated channels in your server with their own rules.
+### 1.1 Project setup
 
-## Enhanced server settings
-### Spam & moderation filters
-Spam & moderation filters can be enabled by installing the Content Filters Gem. This Gem is also required for Federation controls.
+**Pre-requisites**
+* Up & running a Mastodon instance
+* Ruby v3.3.0
 
-[Installation instructions can be found here](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Installation-guide#content-filters)
+1. Download Patchwork Dashboard repository:  
 
-Create custom lists of filtered keywords to control what content from the wider network federates and appears on your server. Or activate one of our pre-set lists - Spam, Crypto, NSFW and Hate Speech.
+    Download the latest release of Patchwork Dashboard Basic from [here](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-basic).   
 
-### Federation controls
-Federation controls can be enabled by installing the Content Filters Gem. This Gem is also required for Spam & moderation filters.
+2. Create .env file by copying the .env.sample file:
 
-[Installation instructions can be found here](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Installation-guide#content-filters)
+```bash
+cp .env.sample .env
+```
 
-Decide which parts of the social web you want to be connected to - opt in or out of connections to Bluesky, Threads, the Fediverse & nostr.
+3. Read the comments mentioned in the ENV file thoroughly and configure the environment accordingly.
 
-Federation choices are listed publicly on your server home page, helping new users decide which server they want to join.
+4. Install the gems:
+```bash
+bundle install
+```
 
-These controls won’t affect your IFTAS blocklists or connections within the Fediverse at first, but we’re hoping to integrate IFTAS services down the road.
+5. Run database migrations:
+```bash
+bundle exec rails db:migrate
+```
 
-## Enhanced end user experience
-### Guest sign in
-Allow anyone with a Mastodon account to participate on your server with guest sign-in. You can control their access and permissions in each Channel, creating levels of engagement and participation.
+6. Import required data and create a master admin account:
+```bash
+bundle exec rails db:seed
+```
 
-### Advanced post features
-Additional post features can be enabled by installing the Post Gem. 
+7. Start your server(change the port number according to your need):
+```bash
+bundle exec rails s -p 3002
+```
 
-[Instructions for installing the Post Gem can be found here.](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Installation-guide#advanced-post-features)
+### 1.2 Activate Patchwork Dashboard
+To fully activate your Patchwork Dashboard, add an API key by following below steps:
+1. Generate an API key
+    1. Go to [Patchwork Hub](https://hub.patchwork.online/), register a new account and verify it.
+    2. Once you have verified it, generate an API key on the landing page of the Patchwork Hub.
 
-#### Quote posts
-Enable or prevent users from being able to add their thoughts as they share someone else’s post.
+2. Add the generated API key in your Patchwork Dashboard
+   1. Login to your Patchwork Dashboard with the master admin account.
+   2. On the left-side menu, click the "API key".
+   3. In the API key page, add the Key and Secret values generated from the Patchwork Hub.
+   4. After entering the credential, the Patchwork Dashboard is fully activated.
 
-#### Long posts
-Set a custom character limit for posts on the server.
+### 1.3 Plug-ins installation
+In order to expand your server’s capabilities and let its unique features interface with apps, you must install the following plug-ins in your *Mastodon instance*. This is an essential step. If you do not do this, key features enabled by Patchwork will not be usable by users on your server.
 
-#### Full text search
-Make all text within the server, including user’s posts and bios, are visible to search. Users are able to opt-out if they choose.
+This setup assumes that you have installed Mastodon from source. All four plug-ins are mandatory for your instance.
 
-## Patchwork Channels
-Make and display local, server-run Channels, creating dedicated spaces with their own rules for certain conversations and topics. These can be populated with content from the wider Fediverse and social web, using hashtags and relays.
+- [Accounts](https://github.com/patchwork-hub/accounts)  
+  A Ruby on Rails plugin that adds custom account management, push notifications, and authentication overrides to Mastodon instance.
 
-You can control access & permissions of custom Channels, for example by not allowing Guests to post or making all posts from end-users local only.
+- [Content filters](https://github.com/patchwork-hub/content_filters)  
+  A Ruby on Rails plugin that filters Mastodon timelines by defined keywords and hashtags.
 
-### Curated content
-You can select relevant hashtags from the wider federated network to populate your Channels, as well as specific accounts (key contributors) to include all of the content they post.
+- [Conversations](https://github.com/patchwork-hub/conversations)  
+  A Ruby on Rails plugin that extends Mastodon conversations with custom API endpoints and mobile app functionality.
 
-You can fine tune your selections by choosing whether federated content includes reposts, replies or only original posts.
+- [Posts](https://github.com/patchwork-hub/posts)  
+  A Ruby on Rails plugin that enhances Mastodon’s posting features with customizable character limits, draft management, quote posts, and automatic ALT text generation.
 
-Screen out the noise by using keyword filters to block specific content from taking over your Channel, and choose specific accounts to mute.
 
-### Two timelines
-Each Channel supports users in navigating and organising content with two timelines: All & For You.
+1. Connect to your Mastodon instance's server, access the installation files and locate the Gemfile. Add the ruby gems below to the Gemfile:
+```ruby
+gem "accounts", git: "https://github.com/patchwork-hub/accounts/"
+gem "content_filters", git: "https://github.com/patchwork-hub/content_filters"
+gem "conversations", git: "https://github.com/patchwork-hub/conversations"
+gem "posts", git: "https://github.com/patchwork-hub/posts"
+```
 
-The All timeline includes all the federated content and local posts specific to that Channel.
+2. Run the bundle command to install the gems:
+```bash
+$ bundle install
+```
 
-The For You timeline is a collaboration between you and the user. It only displays posts from Key Contributors and any users or hashtags in the Channel the user has opted to follow.
+3. Run migration command:
+```bash
+$ bundle exec rails db:migrate
+```
 
-### Broadcast
-You can also choose to broadcast your Channel to the social web - allowing users on other Patchwork enhanced servers to discover and participate from their own server. See the sections on the [Discovery Hub](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hubs#discovery-hub) and [Channels](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels) for more detail.
+4. Run the gem setup command for the necessary setup:
+```bash
+bundle exec rake content_filters:install
+```
 
+6. Add below environment keys to your Mastodon instance:
+```yaml
+AUTO_FOLLOW_ENABLED=false
+ALT_TEXT_ENABLED=false
+BOOST_POST_ENABLED=false 
+```
+
+5. After that, restart your application to load the gems.
