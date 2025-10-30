@@ -20,7 +20,7 @@ Patchwork does several things:
 Support is always available. The creators of Patchwork, The Newsmast Foundation, will be happy to support your deployment. Simply get in touch with us at [support@newsmastfoundation.org](mailto:support@newsmastfoundation.org) or through our LinkedIn or Mastodon profiles
 
 
-# Contents
+## Contents
 1. [Home](https://github.com/patchwork-hub/patchwork_dashboard/wiki)
 2. [Dashboard](https://github.com/patchwork-hub/patchwork_dashboard/wiki/patchwork-dashboard)
 3. [Channels](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels)
@@ -59,10 +59,11 @@ For more information, see [here](https://github.com/patchwork-hub/patchwork_dash
 
 [Install Channels](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels#installation-guide)
 
-_Please note, by installing Channels you will install an enhanced version of the Patchwork Dashboard and gain access to all its features. _
+_Please note, by installing Channels you will install an enhanced version of the Patchwork Dashboard and gain access to all its features._
 
 
 **App**
+
 The Newsmast Foundation offers a white labelled app service, based on our best-in-class Mastodon client. 
 
 Our app offers a smooth experience and enables users to make the most of Patchwork’s features. We partner with communities to deploy the app according to their needs.
