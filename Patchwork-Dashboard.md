@@ -1,4 +1,4 @@
-[Jump to installation guide]( )
+[Jump to installation guide](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Patchwork-Dashboard#installation-guide)
 
 The dashboard makes it easier to manage your Mastodon instance, and gives you more control. It also enhances the experience of users on your server by bringing additional features.
 
