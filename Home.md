@@ -14,6 +14,7 @@ The idea behind Patchwork is to bring new layers and services to ActivityPub net
 Patchwork does several things:
 * New features for your Mastodon server
 * Streamlines management of your Mastodon server
+* Allows you to create and host custom feeds aka Channels
 * Enable features in front-end clients, like apps developed by The Newsmast Foundation
 
 Support is always available. The creators of Patchwork, The Newsmast Foundation, will be happy to support your deployment. Simply get in touch with us at [support@newsmastfoundation.org](mailto:support@newsmastfoundation.org) or through our LinkedIn or Mastodon profiles
