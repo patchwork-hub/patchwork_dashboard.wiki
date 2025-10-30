@@ -18,9 +18,9 @@ We also run [Channel.org](https://home.channel.org/) - a service building social
 
 This installation guide is for communities that control their own Mastodon server **and** are in the process of deploying a white-label app with the support of The Newsmast Foundation. 
 
-In order to enable The Newsmast Foundation's apps to work, you must install the following plug-ins in *your Mastodon instance*. This is an essential step. If you do not do this, key features will not be usable by users of your app.
+In order to enable The Newsmast Foundation's apps to work, you need to install the following plug-ins in *your Mastodon instance* as required to deliver the associated features in the app. This is an essential step to deliver these features to your users. The version of the app you install needs to be matched to these Gems, to ensure that the app works as expected.
 
-This setup assumes that you have installed Mastodon from source. All four plug-ins are mandatory for your instance.
+This setup assumes that you have installed Mastodon from source.
 
 - [Accounts](https://github.com/patchwork-hub/accounts)  
   A Ruby on Rails plugin that adds custom account management, push notifications, and authentication overrides to Mastodon instance.
