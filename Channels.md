@@ -1,4 +1,4 @@
-# Overview
+## Overview
 [Jump to installation guide](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels#installation-guide)
 
 Channels are custom feeds for the open social web, connecting conversations and communities from across the decentralised open social web.
