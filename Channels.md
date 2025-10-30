@@ -1,38 +1,122 @@
 # Overview
-The open, decentralised nature of the social web has made it a sprawling network. It empowers and protects users, and creates opportunity for innovation, resulting in a huge pool of apps and platforms. However, connecting the various threads and bubbles together into thriving communities is challenging.
+[Jump to installation guide]( )
 
-Patchwork looks to connect relevant conversations through Channels. Channels are “micro-Mastodon servers” which are publicly available and discoverable outside of your local server, with permissions for engagement and participation controlled by the Channel creator.
+Channels are custom feeds for the open social web, connecting conversations and communities from across the decentralised open social web.
 
-In practice, they are similar to Feeds on Bluesky.
+The Channels package allows you to build and host Channels locally on your server. Channel creation and management happen in the dashboard.
 
-Different ways Channels can be deployed:
-* Updates & blogging - Create a content stream for your updates, blogs or other specific content, either posted locally or even integrated with Wordpress.
-* Community building - Bring enthusiasts together with themed Channels, boosting organic, peer to peer connection between people across the social web.
+See examples of Channels curated by us [here](https://home.channel.org/search/newsmast) and made by the public [here](https://home.channel.org/search/channels).
 
-## Creating & broadcasting Channels
-Channels can either be built from scratch or converted from the “All” timeline of a Community, hosted on a Patchwork enhanced server. 
+## Channels features
+Channels are:
+* Customisable with an avatar, header and bio
+* Curated by following contributors and muting keywords or post types like replies or reposts
+* Broadcast across the open social web, including to platforms like Mastodon or Bluesky
+* Followable
 
-The creation process of a Channel from scratch is very similar to the Community creation process. See the [Patchwork Community](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Patchwork-Basic#patchwork-community) section for more detail.
+The Channel creation wizard in the dashboard offers a step by step guide to creating Channels.
 
-Channels are broadcast through:
-* Discovery Hub - Users and admins on other Patchwork servers can browse, follow and integrate your Channels to their servers through the Discovery Hub. See the [Discovery Hub](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Hubs#discovery-hub) section for more detail.
-* Feeds - Available to all social web accounts as a followable Feed. See [Feeds](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels#feeds) for more detail.
-* Third party apps - Your Channel can be discovered by users on third party apps if the app enables Hooks.
+## Installation guide
+_Please note, by installing Channels you will install an enhanced version of the Patchwork Dashboard and gain access to all its features. You do not need to install the dashboard separately._
 
-## Feeds
-Feeds mirror Channels by reposting their content to another location on the social web, allowing anyone to follow them regardless of whether their server is enhanced with Patchwork or whether they’re using a compatible app.
+You can install Patchwork from source-code or using a Docker image. To install from source-code, please see the instructions on below. To install Patchwork using a Docker image, please use the guides [here](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_MVP_FLAVOR.md).
 
-All content from a Community is reposted, including content that does not originate on your server. For example, if you set up a Community that includes posts from the wider network using #Bookstodon, then the Feed will repost everything from that # that comes through to your server, meaning they could be very high volume.
+### 1.1 Project setup
 
-This gives your Channels and Communities an even more expansive reach, allowing you to network people with similar interests across the social web.
+**Pre-requisites**
+* Up & running a Mastodon instance
+* Ruby v3.3.0
 
-When following Feeds, It is recommended that high-volume Feeds are added to a List and muted from a user’s main timeline to avoid them taking over.
+1. Download Patchwork Dashboard repository:  
 
-See Feeds in action and explore Newsmast Communities as Feeds [here](https://newsmast.community/about).
+    Download the latest release of Patchwork Dashboard Basic from [here](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-mvp).   
 
-## Integrating Channels to your server
-Channels can be integrated alongside your server’s local timelines and Communities as additional timelines, either by users or at a server level by admins.
+2. Create .env file by copying the .env.sample file:
 
-Functionally, this would mean you can introduce and participate in Communities hosted on other servers without having to leave your neighbourhood.
+```bash
+cp .env.sample .env
+```
 
-From launch, you’ll have the option to integrate any of Newsmast’s 60+ curated Communities covering everything from News to Science to Lifestyle.
+3. Read the comments mentioned in the ENV file thoroughly and configure the environment accordingly.
+
+4. Install the gems:
+```bash
+bundle install
+```
+
+5. Run database migrations:
+```bash
+bundle exec rails db:migrate
+```
+
+6. Import required data and create a master admin account:
+```bash
+bundle exec rails db:seed
+```
+
+7. Start your server(change the port number according to your need):
+```bash
+bundle exec rails s -p 3002
+```
+
+### 1.2 Activate Patchwork Dashboard
+To fully activate your Patchwork Dashboard, add an API key by following below steps:
+1. Generate an API key
+    1. Go to [Patchwork Hub](https://hub.patchwork.online/), register a new account and verify it.
+    2. Once you have verified it, generate an API key on the landing page of the Patchwork Hub.
+
+2. Add the generated API key in your Patchwork Dashboard
+   1. Login to your Patchwork Dashboard with the master admin account.
+   2. On the left-side menu, click the "API key".
+   3. In the API key page, add the Key and Secret values generated from the Patchwork Hub.
+   4. After entering the credential, the Patchwork Dashboard is fully activated.
+
+### 1.3 Plug-ins installation
+In order to expand your server’s capabilities and let its unique features interface with apps, you must install the following plug-ins in your *Mastodon instance*. This is an essential step. If you do not do this, key features enabled by Patchwork will not be usable by users on your server.
+
+This setup assumes that you have installed Mastodon from source. All four plug-ins are mandatory for your instance.
+
+- [Accounts](https://github.com/patchwork-hub/accounts)  
+  A Ruby on Rails plugin that adds custom account management, push notifications, and authentication overrides to Mastodon instance.
+
+- [Content filters](https://github.com/patchwork-hub/content_filters)  
+  A Ruby on Rails plugin that filters Mastodon timelines by defined keywords and hashtags.
+
+- [Conversations](https://github.com/patchwork-hub/conversations)  
+  A Ruby on Rails plugin that extends Mastodon conversations with custom API endpoints and mobile app functionality.
+
+- [Posts](https://github.com/patchwork-hub/posts)  
+  A Ruby on Rails plugin that enhances Mastodon’s posting features with customizable character limits, draft management, quote posts, and automatic ALT text generation.
+
+
+1. Connect to your Mastodon instance's server, access the installation files and locate the Gemfile. Add the ruby gems below to the Gemfile:
+```ruby
+gem "accounts", git: "https://github.com/patchwork-hub/accounts/"
+gem "content_filters", git: "https://github.com/patchwork-hub/content_filters"
+gem "conversations", git: "https://github.com/patchwork-hub/conversations"
+gem "posts", git: "https://github.com/patchwork-hub/posts"
+```
+
+2. Run the bundle command to install the gems:
+```bash
+$ bundle install
+```
+
+3. Run migration command:
+```bash
+$ bundle exec rails db:migrate
+```
+
+4. Run the gem setup command for the necessary setup:
+```bash
+bundle exec rake content_filters:install
+```
+
+6. Add below environment keys to your Mastodon instance:
+```yaml
+AUTO_FOLLOW_ENABLED=false
+ALT_TEXT_ENABLED=false
+BOOST_POST_ENABLED=false 
+```
+
+5. After that, restart your application to load the gems.
