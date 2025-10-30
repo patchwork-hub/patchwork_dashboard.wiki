@@ -10,13 +10,11 @@ Once your Mastodon server is up and running, please begin with this repository t
 
 This is the core of Patchwork’s frame, introducing new features itself to make your server more powerful, and allowing you to install additional Patchwork plug-ins with ease.
 
-There are two flavours of Patchwork. Patchwork Basic and Patchwork MVP.
-
-You can install the dashboard from source-code or using a Docker image. 
+The Patchwork Dashboard comes in two flavours - Patchwork Basic and Patchwork MVP. You can install either flavour from source-code or using a Docker image. 
 
 To install from source-code, please see the instructions on below.
 
-To install Patchwork using a Docker image, please use the guides for Patchwork Basic [here](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_BASIC_FLAVOR.md) and Patchwork MVP [here](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_MVP_FLAVOR.md). Dashboard Basic using a Docker image
+To install Patchwork using a Docker image, please use the guides for Patchwork Basic [here](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_BASIC_FLAVOR.md) and Patchwork MVP [here](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_MVP_FLAVOR.md).
 
 
 # Dashboard installation guide
