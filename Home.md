@@ -26,11 +26,12 @@ Support is always available. The creators of Patchwork, The Newsmast Foundation,
 3. [Channels](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels)
 4. [Apps](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Apps) 
 5. [Is Patchwork for me?](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Is-Patchwork-for-me%3F)
-6. [The Newsmast Foundation](https://github.com/patchwork-hub/patchwork_dashboard/wiki/The-Newsmast-Foundation)
-7. [Licensing](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Licensing)
+6. [Patchwork implementations](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Patchwork-implementations)
+7. [The Newsmast Foundation](https://github.com/patchwork-hub/patchwork_dashboard/wiki/The-Newsmast-Foundation)
+8. [Licensing](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Licensing)
 
 
-## What does Patchwork do?
+## What does Patchwork do
 Patchwork has three components: a dashboard, channels and an app. Each of these can be deployed individually depending on your requirements. Apps are deployed for communities in coordination with The Newsmast Foundation.
 
 **Dashboard**
