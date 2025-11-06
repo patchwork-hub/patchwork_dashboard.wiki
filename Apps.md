@@ -1,6 +1,8 @@
 # Overview
 [Jump to the installation guide](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Apps#installation-guide)
 
+[Jump to the app repository](https://github.com/patchwork-hub/patchwork-app)
+
 The Newsmast Foundation offers a white labelled app service, based on our best-in-class Mastodon client.
 
 We partner with communities to deploy the app according to their needs.
