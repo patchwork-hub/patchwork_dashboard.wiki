@@ -26,6 +26,26 @@ Media Revolution is a campaign to transform the global media landscape by streng
 
 [Web app](https://github.com/patchwork-hub/mome-web-app)
 
+### Newsmast
+
+Newsmast is a social media community for knowledge sharing, anchored by curated feeds.
+
+[Dashboard](https://github.com/patchwork-hub/patchwork_dashboard)
+
+[Mobile app](https://github.com/patchwork-hub/newsmast-app)
+
+Web app
+
+### Patchwork
+
+Patchwork is a public facing demo app to show the functionality of the Patchwork system.
+
+[Dashboard](https://github.com/patchwork-hub/patchwork-demo-dashboard)
+
+[Mobile app](https://github.com/patchwork-hub/patchwork-app)
+
+[Web app](https://github.com/patchwork-hub/patchwork-demo-web-app)
+
 ### qlub.social app
 
 Qlub.social is a French-language community for Quebec province, Canada.
