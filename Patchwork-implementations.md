@@ -1,18 +1,24 @@
 # Overview
 
-Patchwork has been deployed for several communities. 
+Patchwork is software designed to support community building. It runs alongside a Mastodon server, adding layers for customisation and a dedicated client app. Patchwork has been deployed for several communities which are listed on this page.
 
 This page indexes the relevant repositories for each project. Please see the links below.
 
+Please note that Patchwork requires a Mastodon server to be installed first.
+
 Please note that all apps require gem installations on the server, as detailed [here](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Apps#installation-guide).
 
-### The Bristol Cable
+### The Bristol Cable app
+
+The Bristol Cable is a locally owned independent news publication in Bristol, UK. The Bristol Cable app was designed by a joint team from Newsmast and the Cable to produce a combined news and social app for paid supporters.
 
 [Dashboard](https://github.com/patchwork-hub/bristol-cable-dashboard)
 
 [Mobile app](https://github.com/patchwork-hub/bristol-cable-mastodon)
 
-### Mo-me (Media Revolution)
+### Mo-Me app
+
+Media Revolution is a campaign to transform the global media landscape by strengthening independent, non-Billionaire owned media through community building. Mo-Me is a social media platform for media rebels, a safe, empowering place to migrate to once you've left Big Tech social media platforms.
 
 [Dashboard](https://github.com/patchwork-hub/mome-dashboard)
 
@@ -20,13 +26,17 @@ Please note that all apps require gem installations on the server, as detailed [
 
 [Web app](https://github.com/patchwork-hub/mome-web-app)
 
-### qlub.social
+### qlub.social app
+
+Qlub.social is a French-language community for Quebec province, Canada.
 
 [Dashboard](https://github.com/patchwork-hub/qlub-social-dashboard)
 
 [Mobile app](https://github.com/patchwork-hub/qlub-social)
 
-### twt.cymru
+### twt.cymru app
+
+Twt.cymru (toot.wales) is a vibrant Mastodon based community for the global Cymraeg/Welsh diaspora.
 
 [Dashboard](https://github.com/patchwork-hub/patchwork_dashboard)
 
