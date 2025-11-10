@@ -1,12 +1,12 @@
 # Overview
 
-Patchwork is software designed to support community building. It runs alongside a Mastodon server, adding layers for customisation and a dedicated client app. Patchwork has been deployed for several communities which are listed on this page.
+[Patchwork](https://github.com/patchwork-hub/patchwork_dashboard/wiki) is the software supporting communities with their own social media infrastructure. It runs alongside a Mastodon server, adding layers for customisation and a dedicated client app.
 
-This page indexes the relevant repositories for each project. Please see the links below.
+This page is an index of the relevant source code for each community that has implemented Patchwork. Please see the links below.
 
-Please note that Patchwork requires a Mastodon server to be installed first.
+Please note that Patchwork requires a [Mastodon](https://github.com/mastodon/mastodon) server to be installed first.
 
-Please note that all apps require gem installations on the server, as detailed [here](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Apps#installation-guide).
+Please note that all apps require gems to be installed on the Mastodon server, as detailed [here](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Apps#installation-guide).
 
 ### The Bristol Cable app
 
