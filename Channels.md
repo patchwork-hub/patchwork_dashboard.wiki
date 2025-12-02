@@ -63,7 +63,8 @@ bundle exec rails s -p 3002
 To fully activate your Patchwork Dashboard, add an API key by following below steps:
 1. Generate an API key
     1. Go to [Patchwork Hub](https://hub.patchwork.online/), register a new account and verify it.
-    2. Once you have verified it, generate an API key on the landing page of the Patchwork Hub.
+    2. Configure your server by adding your Mastodon server URL (e.g., https://mastodon.social) and your Dashboard URL (e.g., https://dashboard.mastodon.social).
+    3. Generate an API key, then copy the KEY and SECRET values. You'll need to add both to the API Key section in your Patchwork Dashboard.
 
 2. Add the generated API key in your Patchwork Dashboard
    1. Login to your Patchwork Dashboard with the master admin account.
