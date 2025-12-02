@@ -88,7 +88,7 @@ This setup assumes that you have installed Mastodon from source. All four plug-i
   A Ruby on Rails plugin that extends Mastodon conversations with custom API endpoints and mobile app functionality.
 
 - [Custom feeds](https://github.com/patchwork-hub/custom_feeds)
-  A Ruby on Rails plugin that provides customizable timeline functionality for social media applications.
+  A Ruby on Rails plugin that provides customizable timeline functionality for Mastodon.
 
 - [Posts](https://github.com/patchwork-hub/posts)  
   A Ruby on Rails plugin that enhances Mastodon’s posting features with customizable character limits, draft management, quote posts, and automatic ALT text generation.
