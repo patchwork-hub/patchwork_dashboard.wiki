@@ -29,7 +29,7 @@ You can install Patchwork Channels from source-code or using a Docker image. To 
 
 1. Download Patchwork Channels repository:  
 
-    Download the latest release of Patchwork Dashboard from [here](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0).   
+    Download the latest release of Patchwork Channels from [here](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0).   
 
 2. Create .env file by copying the .env.sample file:
 
