@@ -17,7 +17,7 @@ Channels are:
 The Channel creation wizard in the dashboard offers a step by step guide to creating Channels.
 
 ## Installation guide
-_Please note, by installing Patchwork Channels you will install an enhanced version of the Patchwork Dashboard and gain access to all its features. You do not need to install the dashboard separately._
+_Please note, by installing Patchwork Channels you will install an enhanced version of the Patchwork Dashboard and gain access to all its features._
 
 You can install Patchwork Channels from source-code or using a Docker image. To install from source-code, please see the instructions on below. To install Patchwork Channels using a Docker image, please use the guides [here](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION.md).
 
