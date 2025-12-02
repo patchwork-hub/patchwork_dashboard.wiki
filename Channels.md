@@ -24,7 +24,7 @@ You can install Patchwork Channels from source-code or using a Docker image. To 
 ### 1.1 Project setup
 
 **Pre-requisites**
-* Up & running a Mastodon instance
+* A up & running Mastodon instance
 * Ruby v3.3.0
 
 1. Download Patchwork Channels repository:  
@@ -56,7 +56,8 @@ bundle exec rails db:seed
 
 7. Start your server(change the port number according to your need):
 ```bash
-bundle exec rails s -p 3002
+bundle exec rails s -p 3001
+bundle exec sidekiq -C config/sidekiq.yml
 ```
 
 ### 1.2 Activate Patchwork Dashboard
