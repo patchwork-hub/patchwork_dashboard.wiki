@@ -99,6 +99,7 @@ This setup assumes that you have installed Mastodon from source. All four plug-i
 gem "accounts", git: "https://github.com/patchwork-hub/accounts/"
 gem "content_filters", git: "https://github.com/patchwork-hub/content_filters"
 gem "conversations", git: "https://github.com/patchwork-hub/conversations"
+gem "custom_feeds", git: "https://github.com/patchwork-hub/custom_feeds"
 gem "posts", git: "https://github.com/patchwork-hub/posts"
 ```
 
