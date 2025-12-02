@@ -120,9 +120,36 @@ bundle exec rake content_filters:install
 
 6. Add below environment keys to your Mastodon instance:
 ```yaml
-AUTO_FOLLOW_ENABLED=false
-ALT_TEXT_ENABLED=false
-BOOST_POST_ENABLED=false 
+# The unique identifier for your Google Firebase project.
+FIREBASE_PROJECT_ID: "your_firebase_project_id"          
+
+# File name (with extension) of the Firebase Service Account private key.      
+FIREBASE_KEY_FILE_NAME: "your_firebase_private_key_file_name.json"   
+
+# Display name for outgoing push notifications.
+NOTIFICATION_SENDER_NAME: "your_push_notificat_on_sender_name"  
+
+# Name shown in the "From" field of sent emails.
+MAIL_SENDER_NAME: "your_mail_sender_name"       
+
+# Public URL for email logo.
+MAIL_LOGO_URL: "https://example.com.s3.eu-west-2.amazonaws.com/example.png"   
+
+# iOS App Store download link.
+IOS_APP_STORE_URL: "https://apps.apple.com/us/app/patchwork-your-social-media/id6749952762"   
+
+# Google Play Store download link.
+ANDROID_APP_STORE_URL: "https://play.google.com/store/apps/details?id=com.patchwork.demo&hl=en" 
+
+# App privacy policy URL.
+PRIVACY_POLICY_URL: "https://patchwork.io/privacy-policy"             
+
+# App terms and conditions URL.
+TERMS_AND_CONDITIONS_URL: "https://patchwork.io/terms-of-service"    
+
+# Enable or disable post reblogging by channel bot.
+BOOST_BOT_ENABLED: true                                               
+
 ```
 
 5. After that, restart your application to load the gems.
