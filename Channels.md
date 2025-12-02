@@ -87,7 +87,7 @@ This setup assumes that you have installed Mastodon from source. All four plug-i
 - [Conversations](https://github.com/patchwork-hub/conversations)  
   A Ruby on Rails plugin that extends Mastodon conversations with custom API endpoints and mobile app functionality.
 
-- [Custom feeds](https://github.com/patchwork-hub/custom_feeds)
+- [Custom feeds](https://github.com/patchwork-hub/custom_feeds)  
   A Ruby on Rails plugin that provides customizable timeline functionality for Mastodon.
 
 - [Posts](https://github.com/patchwork-hub/posts)  
