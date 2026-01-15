@@ -17,7 +17,6 @@ Channels are:
 The Channel creation wizard in the dashboard offers a step by step guide to creating Channels.
 
 ## Installation guide
-_Please note, by installing Patchwork Channels you will install an enhanced version of the Patchwork Dashboard and gain access to all its features._
 
 You can install Patchwork Channels from source-code or using a Docker image. To install from source-code, please see the instructions on below. To install Patchwork Channels using Docker approach, please use the guides [here](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION.md).
 
@@ -37,7 +36,7 @@ You can install Patchwork Channels from source-code or using a Docker image. To 
 cp .env.sample .env
 ```
 
-3. Read the comments mentioned in the ENV file thoroughly and configure the environment accordingly.
+3. Carefully read the comments in the ENV file and configure the environment accordingly, then set CHANNELS_ENABLED=true.
 
 4. Install the gems:
 ```bash
