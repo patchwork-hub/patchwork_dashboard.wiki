@@ -36,7 +36,7 @@ Patchwork has three components: a dashboard, channels and an app. Each of these 
 
 **Dashboard**
 
-The basic dashboard, running alongside your Mastodon server, which allows you to activate new features on your server, including:
+The dashboard, running alongside your Mastodon server, which allows you to activate new features on your server, including:
 * Opt users in to search
 * Custom post length
 * Auto-Bluesky bridge
@@ -59,8 +59,6 @@ See examples of Channels curated by us [here](https://home.channel.org/search/ne
 For more information, see [here](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels)
 
 [Install Channels](https://github.com/patchwork-hub/patchwork_dashboard/wiki/Channels#installation-guide)
-
-_Please note, by installing Channels you will install an enhanced version of the Patchwork Dashboard and gain access to all its features._
 
 
 **App**
