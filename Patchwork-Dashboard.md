@@ -30,7 +30,7 @@ Block harmful content arriving on your server from the federated network. Filter
 Replace the Mastodon logo in automatic emails with your own. This feature allows you to add your own header image, footer image and accent colour.
 
 ## Installation guide
-You can install Patchwork from source-code or using a Docker image. To install from source-code, please see the instructions on below. To install Patchwork using a Docker image, please use the guides [here](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION_BASIC_FLAVOR.md).
+You can install Patchwork from source-code or using a Docker image. To install from source-code, please see the instructions on below. To install Patchwork using a Docker image, please use the guides [here](https://github.com/patchwork-hub/patchwork_dashboard/blob/main/DOCKER_INSTALLATION.md).
 
 ### 1.1 Project setup
 
@@ -40,7 +40,7 @@ You can install Patchwork from source-code or using a Docker image. To install f
 
 1. Download Patchwork Dashboard repository:  
 
-    Download the latest release of Patchwork Dashboard Basic from [here](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0-basic).   
+    Download the latest release of Patchwork Dashboard from [here](https://github.com/patchwork-hub/patchwork_dashboard/releases/tag/v1.0.0).   
 
 2. Create .env file by copying the .env.sample file:
 
