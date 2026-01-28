@@ -147,7 +147,7 @@ PRIVACY_POLICY_URL: "https://patchwork.io/privacy-policy"
 TERMS_AND_CONDITIONS_URL: "https://patchwork.io/terms-of-service"    
 
 # Enable or disable post reblogging by channel bot.
-BOOST_BOT_ENABLED: true                                               
+BOOST_BOT_ENABLED: false                                               
 
 ```
 
